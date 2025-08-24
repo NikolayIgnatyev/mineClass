@@ -1,0 +1,192 @@
+/* Стили для Minecraft Inventory Classifier */
+:root{--bg:#0b0e12;--panel:#141a22;--card:#1a222d;--accent:#6ee7ff;--muted:#a3b2c2;--good:#83e377;--warn:#ffd166;--bad:#ff6b6b;--grid:64px;--gap:10px;--radius:12px;--shadow:0 6px 18px rgba(0,0,0,.35);}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:linear-gradient(180deg,#0b0e12 0%,#0e1520 100%);color:#e8f0f8;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Noto Sans",sans-serif}
+header{position:sticky;top:0;z-index:6;background:linear-gradient(180deg,rgba(20,26,34,.95),rgba(20,26,34,.85));backdrop-filter:saturate(140%) blur(6px);border-bottom:1px solid rgba(110,231,255,.08)}
+.wrap{max-width:1200px;margin:0 auto;padding:14px}
+h1{font-size:18px;margin:0 0 6px 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.controls input[type="text"]{flex:1;min-width:220px;padding:10px 12px;border-radius:10px;border:1px solid rgba(110,231,255,.08);background:#0f1622;color:#e8f0f8;outline:none}
+.btn{padding:8px 12px;border-radius:8px;border:1px solid rgba(110,231,255,.08);background:#0f1622;color:#e8f0f8;cursor:pointer;transition:.12s}
+.btn:hover{transform:translateY(-1px)}
+.btn.secondary{border-color:rgba(163,178,194,.06);color:#cfe1f1}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;color:#cfe1f1}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:#0f1824;border:1px solid rgba(110,231,255,.06)}
+.pill b{color:#6ee7ff}
+main{max-width:1200px;margin:18px auto;padding:0 16px 40px}
+.group{background:var(--panel);border:1px solid rgba(110,231,255,.06);border-radius:var(--radius);margin-bottom:14px;box-shadow:var(--shadow)}
+.group-header{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;cursor:pointer}
+.group-header h2{font-size:15px;margin:0}
+.group-header .meta{display:flex;gap:8px;color:#a9bacb;font-size:13px}
+.meta .badge{padding:4px 8px;border-radius:999px;background:#0f1824;border:1px solid rgba(110,231,255,.06)}
+.meta .badge.good{border-color:rgba(131,227,119,.18);color:#c9f7c4}
+.meta .badge.warn{border-color:rgba(255,209,102,.18);color:#ffe8b3}
+.meta .badge.bad{border-color:rgba(255,107,107,.18);color:#ffd2d2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--grid),1fr));gap:var(--gap);padding:10px 12px;border-top:1px dashed rgba(110,231,255,.04)}
+.item {
+  background: var(--card);
+  border: 1px solid rgba(110,231,255,.06);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 6px 10px 6px;
+  position: relative;
+  cursor: pointer;
+  min-width: 70px;
+  min-height: 90px;
+  box-sizing: border-box;
+}
+.item img {
+  width: 42px;
+  height: 42px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,.4));
+  background: transparent;
+  z-index: 1;
+}
+.item .name {
+  font-size: 12px;
+  text-align: center;
+  color: #cfe1f1;
+  margin-top: 2px;
+  margin-bottom: 2px;
+  word-break: break-word;
+  max-width: 64px;
+  z-index: 2;
+}
+.item .stack {
+  position: absolute;
+  right: 6px;
+  bottom: 4px;
+  font-size: 11px;
+  color: #9fb4c9;
+  background: #0d1420;
+  padding: 1px 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(110,231,255,.06);
+  z-index: 3;
+}
+.item .remove {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 6px;
+  padding: 2px 5px;
+  border: 1px solid rgba(255,255,255,0.08);
+  cursor: pointer;
+  z-index: 4;
+  font-size: 15px;
+  color: #ff6b6b;
+  transition: background 0.12s;
+}
+.item .remove:hover {
+  background: rgba(255,107,107,0.15);
+}
+@media (max-width: 600px) {
+  .item {
+    min-width: 54px;
+    min-height: 74px;
+    padding: 6px 2px 8px 2px;
+  }
+  .item .name {
+    font-size: 11px;
+    max-width: 48px;
+  }
+}
+.footer{opacity:.8;font-size:12px;margin-top:24px}
+.hidden{display:none !important}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+textarea{width:100%;min-height:140px;background:#0f1622;color:#e8f0f8;border:1px solid rgba(110,231,255,.06);border-radius:12px;padding:10px}
+.form{display:flex;gap:8px;align-items:center}
+.form input, .form select{padding:8px;border-radius:8px;border:1px solid rgba(110,231,255,.04);background:#0f1622;color:#e8f0f8}
+.small{padding:6px 8px;font-size:13px}
+#itemModal{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--panel);border-radius:12px;padding:16px;box-shadow:var(--shadow);z-index:1000;width:90%;max-width:500px;display:flex;flex-direction:column;gap:10px}
+#itemModal input{width:100%;padding:8px;border-radius:8px;border:1px solid rgba(110,231,255,.04);background:#0f1622;color:#e8f0f8}
+#modalItemList{max-height:300px;overflow-y:auto;display:flex;flex-wrap:wrap;gap:6px;padding:4px;}
+#modalItemList .item {
+  min-width: 48px;
+  min-height: 38px;
+  padding: 4px 2px;
+  font-size: 12px;
+  margin: 0;
+  gap: 2px;
+  background: var(--card);
+  border: 1px solid rgba(110,231,255,.06);
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+#modalItemList .item.selected {
+  border-color: var(--accent);
+  background: #1c2838;
+}
+#modalItemList .item img {
+  width: 28px;
+  height: 28px;
+  margin-right: 4px;
+}
+#itemModal button{align-self:flex-end}
+canvas#itemCanvas{display:block;margin:20px auto;background:#141a22;border:1px solid rgba(110,231,255,.06);border-radius:12px;}
+#itemModal select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(110,231,255,.04);
+  background: #0f1622;
+  color: #e8f0f8;
+  margin-bottom: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color .15s;
+}
+#itemModal select:focus {
+  border-color: var(--accent);
+}
+.remove-group-btn {
+  margin-left: 10px;
+  background: none;
+  border: none;
+  color: #ff6b6b;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 2px 8px;
+  border-radius: 6px;
+  transition: background 0.12s;
+}
+.remove-group-btn:hover {
+  background: rgba(255,107,107,0.08);
+}
+#editItemsModal input[type="text"], #editItemsModal input[type="number"], #editItemsModal select {
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(110,231,255,.08);
+  background: #0f1622;
+  color: #e8f0f8;
+  outline: none;
+  font-size: 14px;
+  transition: border-color .15s;
+  margin-bottom: 0;
+}
+#editItemsModal input[type="text"]:focus, #editItemsModal input[type="number"]:focus, #editItemsModal select:focus {
+  border-color: var(--accent);
+}
+#editItemsModal .edit-item-row {
+  margin-bottom: 4px;
+}
+#editItemsModal #editItemsSearch {
+  min-width: 0;
+  flex: 2;
+}
+#editItemsModal #editItemsStackFilter, #editItemsModal #editItemsIconFilter {
+  min-width: 0;
+  flex: 1;
+}

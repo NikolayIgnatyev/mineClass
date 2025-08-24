@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Minecraft Inventory Classifier — визуализация</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Minecraft: визуализация классификатора</h1>
+      <div class="controls">
+        <input id="search" type="text" placeholder="Поиск по предметам/группам… (например: ender, мёд, стрела)" />
+        <button class="btn" id="btnExport">Экспорт JSON</button>
+        <button class="btn secondary" id="btnImportToggle">Импорт JSON</button>
+        <button class="btn secondary" id="btnCDNToggle">CDN: minecraftitemids.com (вкл)</button>
+      </div>
+      <div style="margin-top:8px; display:flex; gap:8px; align-items:center; flex-wrap:wrap">
+        <button class="btn" id="btnAddGroup">Добавить группу</button>
+        <button class="btn" id="btnOpenModal">Добавить предмет</button>
+        <div style="margin-left:auto; display:flex; gap:8px; align-items:center">
+          <div class="stats" id="globalStats"></div>
+        </div>
+      </div>
+      <div id="importBox" class="hidden" style="margin-top:10px">
+        <div class="row" style="margin-top:8px">
+          <textarea id="importArea" placeholder="Вставь сюда свой JSON классификатора (groups:[{name, items:[{id,name,stack,icon?}]}])"></textarea>
+        </div>
+        <div class="row" style="margin-top:8px">
+          <button class="btn" id="btnImportApply">Заменить данные</button>
+          <button class="btn secondary" id="btnImportSample">Загрузить пример</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div id="app" class="wrap"></div>
+    <canvas id="itemCanvas" width="800" height="400" class="hidden"></canvas>
+    <div class="footer wrap">Подсчёт веса: 64-стак = −1, 16-стак = −4. Лимит фильтра: 45. Если иконки не найдены — подставляется заглушка.</div>
+  </main>
+  <div id="itemModal" class="hidden">
+    <input id="modalSearch" type="text" placeholder="Поиск предметов..." />
+    <div id="modalItemList">Загрузка...</div>
+    <button class="btn" id="modalAddSelected">Добавить выбранные</button>
+    <button class="btn secondary" id="btnModalClose">Закрыть</button>
+  </div>
+  <script src="./main.js"></script>
+</body>
+</html>

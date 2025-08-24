@@ -1,0 +1,4956 @@
+{
+  "items": [
+    {
+      "id": "minecraft:acacia_boat",
+      "ru": "Акация лодка"
+    },
+    {
+      "id": "minecraft:acacia_button",
+      "ru": "Акация кнопка"
+    },
+    {
+      "id": "minecraft:acacia_chest_boat",
+      "ru": "Акация грудная лодка"
+    },
+    {
+      "id": "minecraft:acacia_door",
+      "ru": "Акация дверь"
+    },
+    {
+      "id": "minecraft:acacia_fence",
+      "ru": "Акация забор"
+    },
+    {
+      "id": "minecraft:acacia_fence_gate",
+      "ru": "Ворота ограждения акации"
+    },
+    {
+      "id": "minecraft:acacia_hanging_sign",
+      "ru": "Акация висящий знак"
+    },
+    {
+      "id": "minecraft:acacia_leaves",
+      "ru": "Акация уходит"
+    },
+    {
+      "id": "minecraft:acacia_log",
+      "ru": "Акация журнал"
+    },
+    {
+      "id": "minecraft:acacia_planks",
+      "ru": "Акация доски"
+    },
+    {
+      "id": "minecraft:acacia_pressure_plate",
+      "ru": "Акация давления"
+    },
+    {
+      "id": "minecraft:acacia_sapling",
+      "ru": "Акация саженец"
+    },
+    {
+      "id": "minecraft:acacia_sign",
+      "ru": "Акация знак"
+    },
+    {
+      "id": "minecraft:acacia_slab",
+      "ru": "Акация плита"
+    },
+    {
+      "id": "minecraft:acacia_stairs",
+      "ru": "Акация лестница"
+    },
+    {
+      "id": "minecraft:acacia_trapdoor",
+      "ru": "Акация трюса"
+    },
+    {
+      "id": "minecraft:acacia_wood",
+      "ru": "Акация дерево"
+    },
+    {
+      "id": "minecraft:activator_rail",
+      "ru": "Activator rail"
+    },
+    {
+      "id": "minecraft:air",
+      "ru": "Air"
+    },
+    {
+      "id": "minecraft:allium",
+      "ru": "Allium"
+    },
+    {
+      "id": "minecraft:amethyst_block",
+      "ru": "Аметист блок"
+    },
+    {
+      "id": "minecraft:amethyst_cluster",
+      "ru": "Аметист кластер"
+    },
+    {
+      "id": "minecraft:amethyst_shard",
+      "ru": "Аметист шард"
+    },
+    {
+      "id": "minecraft:ancient_debris",
+      "ru": "Древний мусор"
+    },
+    {
+      "id": "minecraft:andesite",
+      "ru": "Андезит"
+    },
+    {
+      "id": "minecraft:andesite_slab",
+      "ru": "Андезит -плита"
+    },
+    {
+      "id": "minecraft:andesite_stairs",
+      "ru": "Андезитная лестница"
+    },
+    {
+      "id": "minecraft:andesite_wall",
+      "ru": "Андезит стена"
+    },
+    {
+      "id": "minecraft:angler_pottery_sherd",
+      "ru": "Рыболочный керамика шерд"
+    },
+    {
+      "id": "minecraft:anvil",
+      "ru": "Наковальня"
+    },
+    {
+      "id": "minecraft:apple",
+      "ru": "Яблоко"
+    },
+    {
+      "id": "minecraft:archer_pottery_sherd",
+      "ru": "Арчер керамика шерд"
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "ru": "Броня"
+    },
+    {
+      "id": "minecraft:arms_up_pottery_sherd",
+      "ru": "Вверх по -гончар"
+    },
+    {
+      "id": "minecraft:arrow",
+      "ru": "Стрелка"
+    },
+    {
+      "id": "minecraft:axolotl_bucket",
+      "ru": "Аксолотл ведро"
+    },
+    {
+      "id": "minecraft:axolotl_spawn_egg",
+      "ru": "Аксолотлрестовая яйцо"
+    },
+    {
+      "id": "minecraft:azalea",
+      "ru": "Азалия"
+    },
+    {
+      "id": "minecraft:azalea_leaves",
+      "ru": "Азалия уходит"
+    },
+    {
+      "id": "minecraft:azure_bluet",
+      "ru": "Azure bluet"
+    },
+    {
+      "id": "minecraft:baked_potato",
+      "ru": "Запеченный картофель"
+    },
+    {
+      "id": "minecraft:bamboo",
+      "ru": "Бамбук"
+    },
+    {
+      "id": "minecraft:bamboo_block",
+      "ru": "Бамбуковый блок"
+    },
+    {
+      "id": "minecraft:bamboo_button",
+      "ru": "Бамбуковая кнопка"
+    },
+    {
+      "id": "minecraft:bamboo_door",
+      "ru": "Бамбуковая дверь"
+    },
+    {
+      "id": "minecraft:bamboo_chest_raft",
+      "ru": "Бамбук грудный плот"
+    },
+    {
+      "id": "minecraft:bamboo_fence",
+      "ru": "Бамбуковый забор"
+    },
+    {
+      "id": "minecraft:bamboo_fence_gate",
+      "ru": "Бамбуковые ворота забора"
+    },
+    {
+      "id": "minecraft:bamboo_hanging_sign",
+      "ru": "Бамбук висящий знак"
+    },
+    {
+      "id": "minecraft:bamboo_mosaic",
+      "ru": "Бамбуковая мозаика"
+    },
+    {
+      "id": "minecraft:bamboo_mosaic_slab",
+      "ru": "Бамбуковая мозаичная плита"
+    },
+    {
+      "id": "minecraft:bamboo_mosaic_stairs",
+      "ru": "Бамбуковая мозаичная лестница"
+    },
+    {
+      "id": "minecraft:bamboo_planks",
+      "ru": "Бамбуковые доски"
+    },
+    {
+      "id": "minecraft:bamboo_pressure_plate",
+      "ru": "Бамбуковая пластина давления"
+    },
+    {
+      "id": "minecraft:bamboo_raft",
+      "ru": "Бамбуковый плот"
+    },
+    {
+      "id": "minecraft:bamboo_sign",
+      "ru": "Бамбуковый знак"
+    },
+    {
+      "id": "minecraft:bamboo_slab",
+      "ru": "Бамбуковая плита"
+    },
+    {
+      "id": "minecraft:bamboo_stairs",
+      "ru": "Бамбуковая лестница"
+    },
+    {
+      "id": "minecraft:bamboo_trapdoor",
+      "ru": "Бамбуковая ловушка"
+    },
+    {
+      "id": "minecraft:barrel",
+      "ru": "Ствол"
+    },
+    {
+      "id": "minecraft:barrier",
+      "ru": "Барьер"
+    },
+    {
+      "id": "minecraft:basalt",
+      "ru": "Базальт"
+    },
+    {
+      "id": "minecraft:bat_spawn_egg",
+      "ru": "Летучая мышь"
+    },
+    {
+      "id": "minecraft:beacon",
+      "ru": "Маяк"
+    },
+    {
+      "id": "minecraft:bedrock",
+      "ru": "Коренная порода"
+    },
+    {
+      "id": "minecraft:bee_nest",
+      "ru": "Пчелиное гнездо"
+    },
+    {
+      "id": "minecraft:bee_spawn_egg",
+      "ru": "Пчела нерестовано яйцо"
+    },
+    {
+      "id": "minecraft:beef",
+      "ru": "Говядина"
+    },
+    {
+      "id": "minecraft:beehive",
+      "ru": "Улей"
+    },
+    {
+      "id": "minecraft:beetroot",
+      "ru": "Свекла"
+    },
+    {
+      "id": "minecraft:beetroot_seeds",
+      "ru": "Семена свеклы"
+    },
+    {
+      "id": "minecraft:beetroot_soup",
+      "ru": "Сверновая суп"
+    },
+    {
+      "id": "minecraft:bell",
+      "ru": "Колокол"
+    },
+    {
+      "id": "minecraft:big_dripleaf",
+      "ru": "Большой капельница"
+    },
+    {
+      "id": "minecraft:birch_boat",
+      "ru": "Березовая лодка"
+    },
+    {
+      "id": "minecraft:birch_button",
+      "ru": "Березовая кнопка"
+    },
+    {
+      "id": "minecraft:birch_chest_boat",
+      "ru": "Лодка для березы"
+    },
+    {
+      "id": "minecraft:birch_door",
+      "ru": "Березовая дверь"
+    },
+    {
+      "id": "minecraft:birch_fence",
+      "ru": "Березовый забор"
+    },
+    {
+      "id": "minecraft:birch_fence_gate",
+      "ru": "Березовые ворота"
+    },
+    {
+      "id": "minecraft:birch_hanging_sign",
+      "ru": "Березовая висящая знак"
+    },
+    {
+      "id": "minecraft:birch_leaves",
+      "ru": "Березовые листья"
+    },
+    {
+      "id": "minecraft:birch_log",
+      "ru": "Березовый журнал"
+    },
+    {
+      "id": "minecraft:birch_planks",
+      "ru": "Березовые доски"
+    },
+    {
+      "id": "minecraft:birch_pressure_plate",
+      "ru": "Плита давления березы"
+    },
+    {
+      "id": "minecraft:birch_sapling",
+      "ru": "Березовый саженец"
+    },
+    {
+      "id": "minecraft:birch_sign",
+      "ru": "Березовый знак"
+    },
+    {
+      "id": "minecraft:birch_slab",
+      "ru": "Березовая плита"
+    },
+    {
+      "id": "minecraft:birch_stairs",
+      "ru": "Березовая лестница"
+    },
+    {
+      "id": "minecraft:birch_trapdoor",
+      "ru": "Березовая ловушка"
+    },
+    {
+      "id": "minecraft:birch_wood",
+      "ru": "Березовая древесина"
+    },
+    {
+      "id": "minecraft:black_banner",
+      "ru": "Черный баннер"
+    },
+    {
+      "id": "minecraft:black_bed",
+      "ru": "Черная кровать"
+    },
+    {
+      "id": "minecraft:black_candle",
+      "ru": "Черная свеча"
+    },
+    {
+      "id": "minecraft:black_carpet",
+      "ru": "Черный ковер"
+    },
+    {
+      "id": "minecraft:black_concrete",
+      "ru": "Черный бетон"
+    },
+    {
+      "id": "minecraft:black_concrete_powder",
+      "ru": "Черный бетонный порошок"
+    },
+    {
+      "id": "minecraft:black_dye",
+      "ru": "Черный краситель"
+    },
+    {
+      "id": "minecraft:black_glazed_terracotta",
+      "ru": "Черная глазированная терракота"
+    },
+    {
+      "id": "minecraft:black_shulker_box",
+      "ru": "Черная коробка шулькера"
+    },
+    {
+      "id": "minecraft:black_stained_glass",
+      "ru": "Черный витраж"
+    },
+    {
+      "id": "minecraft:black_stained_glass_pane",
+      "ru": "Черная витража"
+    },
+    {
+      "id": "minecraft:black_terracotta",
+      "ru": "Черная терракота"
+    },
+    {
+      "id": "minecraft:black_wool",
+      "ru": "Черная шерсть"
+    },
+    {
+      "id": "minecraft:blackstone",
+      "ru": "Блэкстоун"
+    },
+    {
+      "id": "minecraft:blackstone_slab",
+      "ru": "Блэкстоунская плита"
+    },
+    {
+      "id": "minecraft:blackstone_stairs",
+      "ru": "Блэкстоун лестницы"
+    },
+    {
+      "id": "minecraft:blackstone_wall",
+      "ru": "Блэкстоун стена"
+    },
+    {
+      "id": "minecraft:blade_pottery_sherd",
+      "ru": "Лезвие керамика шерд"
+    },
+    {
+      "id": "minecraft:blast_furnace",
+      "ru": "Взрывная печь"
+    },
+    {
+      "id": "minecraft:blaze_powder",
+      "ru": "Порошок пламени"
+    },
+    {
+      "id": "minecraft:blaze_rod",
+      "ru": "Пламя жезла"
+    },
+    {
+      "id": "minecraft:blaze_spawn_egg",
+      "ru": "Пламя появляется яйцо"
+    },
+    {
+      "id": "minecraft:blue_banner",
+      "ru": "Синий баннер"
+    },
+    {
+      "id": "minecraft:blue_bed",
+      "ru": "Синяя кровать"
+    },
+    {
+      "id": "minecraft:blue_candle",
+      "ru": "Синяя свеча"
+    },
+    {
+      "id": "minecraft:blue_carpet",
+      "ru": "Синий ковер"
+    },
+    {
+      "id": "minecraft:blue_concrete",
+      "ru": "Синий бетон"
+    },
+    {
+      "id": "minecraft:blue_concrete_powder",
+      "ru": "Синий бетонный порошок"
+    },
+    {
+      "id": "minecraft:blue_dye",
+      "ru": "Синий краситель"
+    },
+    {
+      "id": "minecraft:blue_glazed_terracotta",
+      "ru": "Синяя глазурная терракота"
+    },
+    {
+      "id": "minecraft:blue_ice",
+      "ru": "Голубой лед"
+    },
+    {
+      "id": "minecraft:blue_orchid",
+      "ru": "Синяя орхидея"
+    },
+    {
+      "id": "minecraft:blue_shulker_box",
+      "ru": "Blue shulker box"
+    },
+    {
+      "id": "minecraft:blue_stained_glass",
+      "ru": "Синий витраж"
+    },
+    {
+      "id": "minecraft:blue_stained_glass_pane",
+      "ru": "Синий витраж"
+    },
+    {
+      "id": "minecraft:blue_terracotta",
+      "ru": "Голубая терракота"
+    },
+    {
+      "id": "minecraft:blue_wool",
+      "ru": "Синяя шерсть"
+    },
+    {
+      "id": "minecraft:bone",
+      "ru": "Кость"
+    },
+    {
+      "id": "minecraft:bone_block",
+      "ru": "Костный блок"
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "ru": "Костная еда"
+    },
+    {
+      "id": "minecraft:book",
+      "ru": "Книга"
+    },
+    {
+      "id": "minecraft:bookshelf",
+      "ru": "Книжная полка"
+    },
+    {
+      "id": "minecraft:bow",
+      "ru": "Поклон"
+    },
+    {
+      "id": "minecraft:bowl",
+      "ru": "Чаша"
+    },
+    {
+      "id": "minecraft:brain_coral",
+      "ru": "Мозговой коралл"
+    },
+    {
+      "id": "minecraft:brain_coral_block",
+      "ru": "Мозговой коралловый блок"
+    },
+    {
+      "id": "minecraft:brain_coral_fan",
+      "ru": "Brain coral fan"
+    },
+    {
+      "id": "minecraft:bread",
+      "ru": "Хлеб"
+    },
+    {
+      "id": "minecraft:brewer_pottery_sherd",
+      "ru": "Пивоваренная керамика шерд"
+    },
+    {
+      "id": "minecraft:brewing_stand",
+      "ru": "Пивоваренный стенд"
+    },
+    {
+      "id": "minecraft:brick",
+      "ru": "Кирпич"
+    },
+    {
+      "id": "minecraft:brick_slab",
+      "ru": "Кирпичная плита"
+    },
+    {
+      "id": "minecraft:brick_stairs",
+      "ru": "Кирпичная лестница"
+    },
+    {
+      "id": "minecraft:brick_wall",
+      "ru": "Кирпичная стена"
+    },
+    {
+      "id": "minecraft:bricks",
+      "ru": "Кирпичи"
+    },
+    {
+      "id": "minecraft:brown_banner",
+      "ru": "Коричневый баннер"
+    },
+    {
+      "id": "minecraft:brown_bed",
+      "ru": "Коричневая кровать"
+    },
+    {
+      "id": "minecraft:brown_candle",
+      "ru": "Коричневая свеча"
+    },
+    {
+      "id": "minecraft:brown_carpet",
+      "ru": "Коричневый ковер"
+    },
+    {
+      "id": "minecraft:brown_concrete",
+      "ru": "Коричневый бетон"
+    },
+    {
+      "id": "minecraft:brown_concrete_powder",
+      "ru": "Коричневый бетонный порошок"
+    },
+    {
+      "id": "minecraft:brown_dye",
+      "ru": "Коричневый краситель"
+    },
+    {
+      "id": "minecraft:brown_glazed_terracotta",
+      "ru": "Коричневая глазированная терракота"
+    },
+    {
+      "id": "minecraft:brown_mushroom",
+      "ru": "Коричневый гриб"
+    },
+    {
+      "id": "minecraft:brown_mushroom_block",
+      "ru": "Коричневый грибной блок"
+    },
+    {
+      "id": "minecraft:brown_shulker_box",
+      "ru": "Коричневая коробка шулькера"
+    },
+    {
+      "id": "minecraft:brown_stained_glass",
+      "ru": "Коричневые витражи"
+    },
+    {
+      "id": "minecraft:brown_stained_glass_pane",
+      "ru": "Коричневая витража"
+    },
+    {
+      "id": "minecraft:brown_terracotta",
+      "ru": "Коричневая терракота"
+    },
+    {
+      "id": "minecraft:brown_wool",
+      "ru": "Коричневая шерсть"
+    },
+    {
+      "id": "minecraft:brush",
+      "ru": "Щетка"
+    },
+    {
+      "id": "minecraft:bubble_coral",
+      "ru": "Пузырьковый коралл"
+    },
+    {
+      "id": "minecraft:bubble_coral_block",
+      "ru": "Пузырьковый коралловый блок"
+    },
+    {
+      "id": "minecraft:bubble_coral_fan",
+      "ru": "Пузырьковый коралловый вентилятор"
+    },
+    {
+      "id": "minecraft:bucket",
+      "ru": "Ведро"
+    },
+    {
+      "id": "minecraft:budding_amethyst",
+      "ru": "Начинающий аметист"
+    },
+    {
+      "id": "minecraft:bundle",
+      "ru": "Пучок"
+    },
+    {
+      "id": "minecraft:burn_pottery_sherd",
+      "ru": "Сжигать керамику шерд"
+    },
+    {
+      "id": "minecraft:cactus",
+      "ru": "Кактус"
+    },
+    {
+      "id": "minecraft:cake",
+      "ru": "Торт"
+    },
+    {
+      "id": "minecraft:calcite",
+      "ru": "Кальцит"
+    },
+    {
+      "id": "minecraft:calibrated_sculk_sensor",
+      "ru": "Калиброванный датчик скульп"
+    },
+    {
+      "id": "minecraft:campfire",
+      "ru": "Кост"
+    },
+    {
+      "id": "minecraft:candle",
+      "ru": "Свеча"
+    },
+    {
+      "id": "minecraft:carrot",
+      "ru": "Морковь"
+    },
+    {
+      "id": "minecraft:carrot_on_a_stick",
+      "ru": "Морковь на палке"
+    },
+    {
+      "id": "minecraft:cartography_table",
+      "ru": "Картографический стол"
+    },
+    {
+      "id": "minecraft:carved_pumpkin",
+      "ru": "Вырезанная тыква"
+    },
+    {
+      "id": "minecraft:cat_spawn_egg",
+      "ru": "Котрестовая яйцо"
+    },
+    {
+      "id": "minecraft:cauldron",
+      "ru": "Котел"
+    },
+    {
+      "id": "minecraft:cave_spider_spawn_egg",
+      "ru": "Пещер -паук нерестованное яйцо"
+    },
+    {
+      "id": "minecraft:chain",
+      "ru": "Цепь"
+    },
+    {
+      "id": "minecraft:chain_command_block",
+      "ru": "Цепный командный блок"
+    },
+    {
+      "id": "minecraft:chainmail_boots",
+      "ru": "Цепные ботинки"
+    },
+    {
+      "id": "minecraft:chainmail_chestplate",
+      "ru": "Заполнение цепочки"
+    },
+    {
+      "id": "minecraft:chainmail_helmet",
+      "ru": "Шлемал"
+    },
+    {
+      "id": "minecraft:chainmail_leggings",
+      "ru": "Леггинсы цепи"
+    },
+    {
+      "id": "minecraft:charcoal",
+      "ru": "Уголь"
+    },
+    {
+      "id": "minecraft:cherry_boat",
+      "ru": "Вишневая лодка"
+    },
+    {
+      "id": "minecraft:cherry_button",
+      "ru": "Вишня кнопка"
+    },
+    {
+      "id": "minecraft:cherry_chest_boat",
+      "ru": "Шебри для сундука"
+    },
+    {
+      "id": "minecraft:cherry_door",
+      "ru": "Вишневая дверь"
+    },
+    {
+      "id": "minecraft:cherry_fence",
+      "ru": "Вишневый забор"
+    },
+    {
+      "id": "minecraft:cherry_fence_gate",
+      "ru": "Ворота вишневого ограждения"
+    },
+    {
+      "id": "minecraft:cherry_hanging_sign",
+      "ru": "Вишня вишня"
+    },
+    {
+      "id": "minecraft:cherry_leaves",
+      "ru": "Вишневые листья"
+    },
+    {
+      "id": "minecraft:cherry_log",
+      "ru": "Черри журнал"
+    },
+    {
+      "id": "minecraft:cherry_planks",
+      "ru": "Вишневые доски"
+    },
+    {
+      "id": "minecraft:cherry_pressure_plate",
+      "ru": "Тарелка на вишне"
+    },
+    {
+      "id": "minecraft:cherry_sapling",
+      "ru": "Вишневый саженец"
+    },
+    {
+      "id": "minecraft:cherry_sign",
+      "ru": "Вишневый знак"
+    },
+    {
+      "id": "minecraft:cherry_slab",
+      "ru": "Вишневая плита"
+    },
+    {
+      "id": "minecraft:cherry_stairs",
+      "ru": "Вишневая лестница"
+    },
+    {
+      "id": "minecraft:cherry_trapdoor",
+      "ru": "Вишневый ловушка"
+    },
+    {
+      "id": "minecraft:cherry_wood",
+      "ru": "Вишневый лес"
+    },
+    {
+      "id": "minecraft:chest",
+      "ru": "Грудь"
+    },
+    {
+      "id": "minecraft:chest_minecart",
+      "ru": "Грудь minecart"
+    },
+    {
+      "id": "minecraft:chicken",
+      "ru": "Курица"
+    },
+    {
+      "id": "minecraft:chicken_spawn_egg",
+      "ru": "Яйцо курицы"
+    },
+    {
+      "id": "minecraft:chipped_anvil",
+      "ru": "Накопленная наковальня"
+    },
+    {
+      "id": "minecraft:chiseled_bookshelf",
+      "ru": "Толкая книжная полка"
+    },
+    {
+      "id": "minecraft:chiseled_deepslate",
+      "ru": "Точил deepslate"
+    },
+    {
+      "id": "minecraft:chiseled_nether_bricks",
+      "ru": "Толковано -нижние кирпичи"
+    },
+    {
+      "id": "minecraft:chiseled_polished_blackstone",
+      "ru": "Толкованный полированный блэкстоун"
+    },
+    {
+      "id": "minecraft:chiseled_quartz_block",
+      "ru": "Толковый кварцевый блок"
+    },
+    {
+      "id": "minecraft:chiseled_red_sandstone",
+      "ru": "Точеное красное песчаник"
+    },
+    {
+      "id": "minecraft:chiseled_sandstone",
+      "ru": "Топлый песчаник"
+    },
+    {
+      "id": "minecraft:chiseled_stone_bricks",
+      "ru": "Топлые каменные кирпичи"
+    },
+    {
+      "id": "minecraft:chorus_flower",
+      "ru": "Припев цветок"
+    },
+    {
+      "id": "minecraft:chorus_fruit",
+      "ru": "Припев фруктов"
+    },
+    {
+      "id": "minecraft:chorus_plant",
+      "ru": "Хор завод"
+    },
+    {
+      "id": "minecraft:clay",
+      "ru": "Глина"
+    },
+    {
+      "id": "minecraft:clay_ball",
+      "ru": "Глиняный мяч"
+    },
+    {
+      "id": "minecraft:clock",
+      "ru": "Часы"
+    },
+    {
+      "id": "minecraft:coal",
+      "ru": "Уголь"
+    },
+    {
+      "id": "minecraft:coal_block",
+      "ru": "Угольный блок"
+    },
+    {
+      "id": "minecraft:coal_ore",
+      "ru": "Угольная руда"
+    },
+    {
+      "id": "minecraft:coarse_dirt",
+      "ru": "Грубая грязь"
+    },
+    {
+      "id": "minecraft:coast_armor_trim_smithing_template",
+      "ru": "Шаблон смазывания побережья брони"
+    },
+    {
+      "id": "minecraft:cobbled_deepslate",
+      "ru": "Мощеные deepslate"
+    },
+    {
+      "id": "minecraft:cobbled_deepslate_slab",
+      "ru": "Мощенная глубокая плита"
+    },
+    {
+      "id": "minecraft:cobbled_deepslate_stairs",
+      "ru": "По мощенную глубокую лестницу"
+    },
+    {
+      "id": "minecraft:cobbled_deepslate_wall",
+      "ru": "Мощенная глубокая стена"
+    },
+    {
+      "id": "minecraft:cobblestone",
+      "ru": "Булыжник"
+    },
+    {
+      "id": "minecraft:cobblestone_slab",
+      "ru": "Булыжная плита"
+    },
+    {
+      "id": "minecraft:cobblestone_stairs",
+      "ru": "Сыпуя лестница"
+    },
+    {
+      "id": "minecraft:cobblestone_wall",
+      "ru": "Стенная стена"
+    },
+    {
+      "id": "minecraft:cobweb",
+      "ru": "Паутину"
+    },
+    {
+      "id": "minecraft:cocoa_beans",
+      "ru": "Какао -бобы"
+    },
+    {
+      "id": "minecraft:cod",
+      "ru": "Треска"
+    },
+    {
+      "id": "minecraft:cod_bucket",
+      "ru": "Ковк трески"
+    },
+    {
+      "id": "minecraft:cod_spawn_egg",
+      "ru": "Треска, нерестовая яйцо"
+    },
+    {
+      "id": "minecraft:command_block",
+      "ru": "Командный блок"
+    },
+    {
+      "id": "minecraft:command_block_minecart",
+      "ru": "Командный блок minecart"
+    },
+    {
+      "id": "minecraft:comparator",
+      "ru": "Компаратор"
+    },
+    {
+      "id": "minecraft:compass",
+      "ru": "Компас"
+    },
+    {
+      "id": "minecraft:composter",
+      "ru": "Компостер"
+    },
+    {
+      "id": "minecraft:conduit",
+      "ru": "Проводник"
+    },
+    {
+      "id": "minecraft:cooked_beef",
+      "ru": "Приготовленная говядина"
+    },
+    {
+      "id": "minecraft:cooked_chicken",
+      "ru": "Приготовленная курица"
+    },
+    {
+      "id": "minecraft:cooked_cod",
+      "ru": "Приготовленная треска"
+    },
+    {
+      "id": "minecraft:cooked_mutton",
+      "ru": "Приготовленная баранина"
+    },
+    {
+      "id": "minecraft:cooked_porkchop",
+      "ru": "Приготовленная свинья"
+    },
+    {
+      "id": "minecraft:cooked_rabbit",
+      "ru": "Приготовленный кролик"
+    },
+    {
+      "id": "minecraft:cooked_salmon",
+      "ru": "Приготовленный лосось"
+    },
+    {
+      "id": "minecraft:cookie",
+      "ru": "Печенье"
+    },
+    {
+      "id": "minecraft:copper_block",
+      "ru": "Медный блок"
+    },
+    {
+      "id": "minecraft:copper_ingot",
+      "ru": "Медный слиток"
+    },
+    {
+      "id": "minecraft:copper_ore",
+      "ru": "Медная руда"
+    },
+    {
+      "id": "minecraft:cornflower",
+      "ru": "Кукурузный цвет"
+    },
+    {
+      "id": "minecraft:cow_spawn_egg",
+      "ru": "Яйцо нерести коров"
+    },
+    {
+      "id": "minecraft:cracked_deepslate_bricks",
+      "ru": "Треснутые кирпичи deepslate"
+    },
+    {
+      "id": "minecraft:cracked_deepslate_tiles",
+      "ru": "Треснутые глубоководные плитки"
+    },
+    {
+      "id": "minecraft:cracked_nether_bricks",
+      "ru": "Треснутые нижние кирпичи"
+    },
+    {
+      "id": "minecraft:cracked_polished_blackstone_bricks",
+      "ru": "Потрескавшиеся полированные черные кирпичи"
+    },
+    {
+      "id": "minecraft:cracked_stone_bricks",
+      "ru": "Треснутые каменные кирпичи"
+    },
+    {
+      "id": "minecraft:crafting_table",
+      "ru": "Таблица"
+    },
+    {
+      "id": "minecraft:creeper_banner_pattern",
+      "ru": "Образец баннера creeper"
+    },
+    {
+      "id": "minecraft:creeper_head",
+      "ru": "Черт возьми"
+    },
+    {
+      "id": "minecraft:creeper_spawn_egg",
+      "ru": "Яйцо появления лиалки"
+    },
+    {
+      "id": "minecraft:crimson_button",
+      "ru": "Багровая кнопка"
+    },
+    {
+      "id": "minecraft:crimson_door",
+      "ru": "Багровая дверь"
+    },
+    {
+      "id": "minecraft:crimson_fence",
+      "ru": "Багровый забор"
+    },
+    {
+      "id": "minecraft:crimson_fence_gate",
+      "ru": "Ворота багрового ограждения"
+    },
+    {
+      "id": "minecraft:crimson_fungus",
+      "ru": "Багровый гриб"
+    },
+    {
+      "id": "minecraft:crimson_hanging_sign",
+      "ru": "Багровый висящий знак"
+    },
+    {
+      "id": "minecraft:crimson_hyphae",
+      "ru": "Малиновые гифы"
+    },
+    {
+      "id": "minecraft:crimson_nylium",
+      "ru": "Багровый нейлиум"
+    },
+    {
+      "id": "minecraft:crimson_planks",
+      "ru": "Багровые доски"
+    },
+    {
+      "id": "minecraft:crimson_pressure_plate",
+      "ru": "Пластина малинового давления"
+    },
+    {
+      "id": "minecraft:crimson_roots",
+      "ru": "Багровые корни"
+    },
+    {
+      "id": "minecraft:crimson_sign",
+      "ru": "Багровый знак"
+    },
+    {
+      "id": "minecraft:crimson_slab",
+      "ru": "Багровая плита"
+    },
+    {
+      "id": "minecraft:crimson_stairs",
+      "ru": "Багровая лестница"
+    },
+    {
+      "id": "minecraft:crimson_stem",
+      "ru": "Багровый стебель"
+    },
+    {
+      "id": "minecraft:crimson_trapdoor",
+      "ru": "Crimson trapdoor"
+    },
+    {
+      "id": "minecraft:crossbow",
+      "ru": "Арбалет"
+    },
+    {
+      "id": "minecraft:crying_obsidian",
+      "ru": "Плачет обсидиан"
+    },
+    {
+      "id": "minecraft:cut_copper",
+      "ru": "Вырезать медь"
+    },
+    {
+      "id": "minecraft:cut_copper_slab",
+      "ru": "Вырезать медную плиту"
+    },
+    {
+      "id": "minecraft:cut_copper_stairs",
+      "ru": "Разрежьте медную лестницу"
+    },
+    {
+      "id": "minecraft:cut_red_sandstone",
+      "ru": "Вырезать красный песчаник"
+    },
+    {
+      "id": "minecraft:cut_red_sandstone_slab",
+      "ru": "Ручная плита из красного песчаника"
+    },
+    {
+      "id": "minecraft:cut_sandstone",
+      "ru": "Вырезать песчаник"
+    },
+    {
+      "id": "minecraft:cut_sandstone_slab",
+      "ru": "Руть песчанико -плиты"
+    },
+    {
+      "id": "minecraft:cyan_banner",
+      "ru": "Голубой баннер"
+    },
+    {
+      "id": "minecraft:cyan_bed",
+      "ru": "Голубой кровать"
+    },
+    {
+      "id": "minecraft:cyan_candle",
+      "ru": "Голубая свеча"
+    },
+    {
+      "id": "minecraft:cyan_carpet",
+      "ru": "Головой ковер"
+    },
+    {
+      "id": "minecraft:cyan_concrete",
+      "ru": "Голубой бетон"
+    },
+    {
+      "id": "minecraft:cyan_concrete_powder",
+      "ru": "Голубой бетонный порошок"
+    },
+    {
+      "id": "minecraft:cyan_dye",
+      "ru": "Голубой краситель"
+    },
+    {
+      "id": "minecraft:cyan_glazed_terracotta",
+      "ru": "Голубая глазированная терракота"
+    },
+    {
+      "id": "minecraft:cyan_shulker_box",
+      "ru": "Cyan shulker box"
+    },
+    {
+      "id": "minecraft:cyan_stained_glass",
+      "ru": "Голубая витража"
+    },
+    {
+      "id": "minecraft:cyan_stained_glass_pane",
+      "ru": "Голубая витража"
+    },
+    {
+      "id": "minecraft:cyan_terracotta",
+      "ru": "Голубая терракота"
+    },
+    {
+      "id": "minecraft:cyan_wool",
+      "ru": "Голубая шерсть"
+    },
+    {
+      "id": "minecraft:damaged_anvil",
+      "ru": "Поврежденная наковальня"
+    },
+    {
+      "id": "minecraft:dandelion",
+      "ru": "Одуванчик"
+    },
+    {
+      "id": "minecraft:danger_pottery_sherd",
+      "ru": "Опасная керамика шерд"
+    },
+    {
+      "id": "minecraft:dark_oak_boat",
+      "ru": "Темный дубовый лодка"
+    },
+    {
+      "id": "minecraft:dark_oak_button",
+      "ru": "Темный дуб кнопка"
+    },
+    {
+      "id": "minecraft:dark_oak_chest_boat",
+      "ru": "Сундук с темным дубом"
+    },
+    {
+      "id": "minecraft:dark_oak_door",
+      "ru": "Дверь темного дуба"
+    },
+    {
+      "id": "minecraft:dark_oak_fence",
+      "ru": "Темный дубовый забор"
+    },
+    {
+      "id": "minecraft:dark_oak_fence_gate",
+      "ru": "Ворота ограждения темного дуба"
+    },
+    {
+      "id": "minecraft:dark_oak_hanging_sign",
+      "ru": "Знак темного дуба висящего"
+    },
+    {
+      "id": "minecraft:dark_oak_leaves",
+      "ru": "Темный дубовый листья"
+    },
+    {
+      "id": "minecraft:dark_oak_log",
+      "ru": "Журнал темного дуба"
+    },
+    {
+      "id": "minecraft:dark_oak_planks",
+      "ru": "Темные дубы доски"
+    },
+    {
+      "id": "minecraft:dark_oak_pressure_plate",
+      "ru": "Пластина давления в темном дубе"
+    },
+    {
+      "id": "minecraft:dark_oak_sapling",
+      "ru": "Темный дубовый саженец"
+    },
+    {
+      "id": "minecraft:dark_oak_sign",
+      "ru": "Знак темного дуба"
+    },
+    {
+      "id": "minecraft:dark_oak_slab",
+      "ru": "Темный дубовый плита"
+    },
+    {
+      "id": "minecraft:dark_oak_stairs",
+      "ru": "Темный дубовый лестница"
+    },
+    {
+      "id": "minecraft:dark_oak_trapdoor",
+      "ru": "Темный дубовый люк"
+    },
+    {
+      "id": "minecraft:dark_oak_wood",
+      "ru": "Темный дубовый дерево"
+    },
+    {
+      "id": "minecraft:dark_prismarine",
+      "ru": "Темный призмарин"
+    },
+    {
+      "id": "minecraft:dark_prismarine_slab",
+      "ru": "Темная призмариновая плита"
+    },
+    {
+      "id": "minecraft:dark_prismarine_stairs",
+      "ru": "Темная призмаренная лестница"
+    },
+    {
+      "id": "minecraft:daylight_detector",
+      "ru": "Детектор дневного света"
+    },
+    {
+      "id": "minecraft:dead_brain_coral",
+      "ru": "Мертвый мозговой коралл"
+    },
+    {
+      "id": "minecraft:dead_brain_coral_block",
+      "ru": "Коралловый блок мертвого мозга"
+    },
+    {
+      "id": "minecraft:dead_brain_coral_fan",
+      "ru": "Dead brain coral fan"
+    },
+    {
+      "id": "minecraft:dead_bubble_coral",
+      "ru": "Мертвый пузырь коралл"
+    },
+    {
+      "id": "minecraft:dead_bubble_coral_block",
+      "ru": "Dead bubble coral block"
+    },
+    {
+      "id": "minecraft:dead_bubble_coral_fan",
+      "ru": "Мертвый пузырь коралловый вентилятор"
+    },
+    {
+      "id": "minecraft:dead_bush",
+      "ru": "Мертвый куст"
+    },
+    {
+      "id": "minecraft:dead_fire_coral",
+      "ru": "Dead fire coral"
+    },
+    {
+      "id": "minecraft:dead_fire_coral_block",
+      "ru": "Коралловый блок мертвого огня"
+    },
+    {
+      "id": "minecraft:dead_fire_coral_fan",
+      "ru": "Поклонник dead fire coral"
+    },
+    {
+      "id": "minecraft:dead_horn_coral",
+      "ru": "Dead horn coral"
+    },
+    {
+      "id": "minecraft:dead_horn_coral_block",
+      "ru": "Коралловый блок мертвого рога"
+    },
+    {
+      "id": "minecraft:dead_horn_coral_fan",
+      "ru": "Dead horn coral fan"
+    },
+    {
+      "id": "minecraft:dead_tube_coral",
+      "ru": "Мертвая трубка коралл"
+    },
+    {
+      "id": "minecraft:dead_tube_coral_block",
+      "ru": "Коралловый блок мертвой трубки"
+    },
+    {
+      "id": "minecraft:dead_tube_coral_fan",
+      "ru": "Dead tube coral fan"
+    },
+    {
+      "id": "minecraft:debug_stick",
+      "ru": "Отладка палка"
+    },
+    {
+      "id": "minecraft:decorated_pot",
+      "ru": "Украшенный горшок"
+    },
+    {
+      "id": "minecraft:deepslate",
+      "ru": "Глубокий"
+    },
+    {
+      "id": "minecraft:deepslate_brick_slab",
+      "ru": "Deepslate кирпичная плита"
+    },
+    {
+      "id": "minecraft:deepslate_brick_stairs",
+      "ru": "Deepslate brick лестница"
+    },
+    {
+      "id": "minecraft:deepslate_brick_wall",
+      "ru": "Глубокая кирпичная стена"
+    },
+    {
+      "id": "minecraft:deepslate_bricks",
+      "ru": "Глубокие кирпичи"
+    },
+    {
+      "id": "minecraft:deepslate_coal_ore",
+      "ru": "Deepslate coal fre"
+    },
+    {
+      "id": "minecraft:deepslate_copper_ore",
+      "ru": "Глубокая медная руда"
+    },
+    {
+      "id": "minecraft:deepslate_diamond_ore",
+      "ru": "Deepslate diamond fre"
+    },
+    {
+      "id": "minecraft:deepslate_emerald_ore",
+      "ru": "Deepslate emerald fe"
+    },
+    {
+      "id": "minecraft:deepslate_gold_ore",
+      "ru": "Глубокая золотая руда"
+    },
+    {
+      "id": "minecraft:deepslate_iron_ore",
+      "ru": "Глубокая железная руда"
+    },
+    {
+      "id": "minecraft:deepslate_lapis_ore",
+      "ru": "Deepslate lapis руда"
+    },
+    {
+      "id": "minecraft:deepslate_redstone_ore",
+      "ru": "Deepslate redstone fre"
+    },
+    {
+      "id": "minecraft:deepslate_tile_slab",
+      "ru": "Deepslate plain plab"
+    },
+    {
+      "id": "minecraft:deepslate_tile_stairs",
+      "ru": "Глубокая плитка лестница"
+    },
+    {
+      "id": "minecraft:deepslate_tile_wall",
+      "ru": "Глубокая плитка стена"
+    },
+    {
+      "id": "minecraft:deepslate_tiles",
+      "ru": "Deepslate tiles"
+    },
+    {
+      "id": "minecraft:detector_rail",
+      "ru": "Детекторный рельс"
+    },
+    {
+      "id": "minecraft:diamond",
+      "ru": "Бриллиант"
+    },
+    {
+      "id": "minecraft:diamond_axe",
+      "ru": "Алмазный топор"
+    },
+    {
+      "id": "minecraft:diamond_block",
+      "ru": "Алмазный блок"
+    },
+    {
+      "id": "minecraft:diamond_boots",
+      "ru": "Алмазные ботинки"
+    },
+    {
+      "id": "minecraft:diamond_chestplate",
+      "ru": "Алмазный набор"
+    },
+    {
+      "id": "minecraft:diamond_helmet",
+      "ru": "Алмазный шлем"
+    },
+    {
+      "id": "minecraft:diamond_hoe",
+      "ru": "Алмазная мотыга"
+    },
+    {
+      "id": "minecraft:diamond_horse_armor",
+      "ru": "Алмазная лошадь броня"
+    },
+    {
+      "id": "minecraft:diamond_leggings",
+      "ru": "Алмазные леггинсы"
+    },
+    {
+      "id": "minecraft:diamond_ore",
+      "ru": "Алмазная руда"
+    },
+    {
+      "id": "minecraft:diamond_pickaxe",
+      "ru": "Diamond pickaxe"
+    },
+    {
+      "id": "minecraft:diamond_shovel",
+      "ru": "Алмазная лопата"
+    },
+    {
+      "id": "minecraft:diamond_sword",
+      "ru": "Алмазный меч"
+    },
+    {
+      "id": "minecraft:diorite",
+      "ru": "Диорит"
+    },
+    {
+      "id": "minecraft:diorite_slab",
+      "ru": "Диоритная плита"
+    },
+    {
+      "id": "minecraft:diorite_stairs",
+      "ru": "Диоритная лестница"
+    },
+    {
+      "id": "minecraft:diorite_wall",
+      "ru": "Диоритная стена"
+    },
+    {
+      "id": "minecraft:dirt",
+      "ru": "Грязь"
+    },
+    {
+      "id": "minecraft:dirt_path",
+      "ru": "Грязь"
+    },
+    {
+      "id": "minecraft:dispenser",
+      "ru": "Диспенсер"
+    },
+    {
+      "id": "minecraft:dolphin_spawn_egg",
+      "ru": "Dolphin spawn egg"
+    },
+    {
+      "id": "minecraft:donkey_spawn_egg",
+      "ru": "Осел нерестовая яйцо"
+    },
+    {
+      "id": "minecraft:dragon_breath",
+      "ru": "Дракон дыхание"
+    },
+    {
+      "id": "minecraft:dragon_egg",
+      "ru": "Драконка яйцо"
+    },
+    {
+      "id": "minecraft:dragon_head",
+      "ru": "Драконка голова"
+    },
+    {
+      "id": "minecraft:dried_kelp",
+      "ru": "Высушенная водоросли"
+    },
+    {
+      "id": "minecraft:dried_kelp_block",
+      "ru": "Высушенный блок водорослей"
+    },
+    {
+      "id": "minecraft:dripstone_block",
+      "ru": "Капельный блок"
+    },
+    {
+      "id": "minecraft:dropper",
+      "ru": "Капельница"
+    },
+    {
+      "id": "minecraft:drowned_spawn_egg",
+      "ru": "Утопленное яйцо"
+    },
+    {
+      "id": "minecraft:dune_armor_trim_smithing_template",
+      "ru": "Шаблон сброса дюн"
+    },
+    {
+      "id": "minecraft:echo_shard",
+      "ru": "Echo shard"
+    },
+    {
+      "id": "minecraft:egg",
+      "ru": "Яйцо"
+    },
+    {
+      "id": "minecraft:elder_guardian_spawn_egg",
+      "ru": "Старший опекун, нерестованное яйцо"
+    },
+    {
+      "id": "minecraft:elytra",
+      "ru": "Элитра"
+    },
+    {
+      "id": "minecraft:emerald",
+      "ru": "Изумруд"
+    },
+    {
+      "id": "minecraft:emerald_block",
+      "ru": "Изумрудный блок"
+    },
+    {
+      "id": "minecraft:emerald_ore",
+      "ru": "Изумрудная руда"
+    },
+    {
+      "id": "minecraft:enchanted_book",
+      "ru": "Зачарованная книга"
+    },
+    {
+      "id": "minecraft:enchanted_golden_apple",
+      "ru": "Зачарованное золотое яблоко"
+    },
+    {
+      "id": "minecraft:enchanting_table",
+      "ru": "Очаровательный стол"
+    },
+    {
+      "id": "minecraft:end_crystal",
+      "ru": "Конечный кристалл"
+    },
+    {
+      "id": "minecraft:end_portal_frame",
+      "ru": "Конечный портальный кадр"
+    },
+    {
+      "id": "minecraft:end_rod",
+      "ru": "Конечный стержень"
+    },
+    {
+      "id": "minecraft:end_stone",
+      "ru": "Конец камня"
+    },
+    {
+      "id": "minecraft:end_stone_brick_slab",
+      "ru": "Конец каменной кирпичной плиты"
+    },
+    {
+      "id": "minecraft:end_stone_brick_stairs",
+      "ru": "Конец каменной кирпичной лестницы"
+    },
+    {
+      "id": "minecraft:end_stone_brick_wall",
+      "ru": "Конец каменной кирпичной стены"
+    },
+    {
+      "id": "minecraft:end_stone_bricks",
+      "ru": "Конец каменного кирпичи"
+    },
+    {
+      "id": "minecraft:ender_chest",
+      "ru": "Эндер сундук"
+    },
+    {
+      "id": "minecraft:ender_eye",
+      "ru": "Ender eye"
+    },
+    {
+      "id": "minecraft:ender_pearl",
+      "ru": "Ender pearl"
+    },
+    {
+      "id": "minecraft:enderman_spawn_egg",
+      "ru": "Эндерман нерестован яйцо"
+    },
+    {
+      "id": "minecraft:endermite_spawn_egg",
+      "ru": "Эндермит -нажимание яйца"
+    },
+    {
+      "id": "minecraft:evoker_spawn_egg",
+      "ru": "Эвокер появляется яйцо"
+    },
+    {
+      "id": "minecraft:experience_bottle",
+      "ru": "Испытать бутылку"
+    },
+    {
+      "id": "minecraft:explorer_pottery_sherd",
+      "ru": "Исследователь керамика шерд"
+    },
+    {
+      "id": "minecraft:exposed_copper",
+      "ru": "Обнаженная медь"
+    },
+    {
+      "id": "minecraft:exposed_cut_copper",
+      "ru": "Открытая медная медь"
+    },
+    {
+      "id": "minecraft:exposed_cut_copper_slab",
+      "ru": "Выставленная медная плита"
+    },
+    {
+      "id": "minecraft:exposed_cut_copper_stairs",
+      "ru": "Выставленная медная лестница"
+    },
+    {
+      "id": "minecraft:eye_armor_trim_smithing_template",
+      "ru": "Шаблон смазания глаз"
+    },
+    {
+      "id": "minecraft:farmland",
+      "ru": "Сельскохозяйственная угодья"
+    },
+    {
+      "id": "minecraft:feather",
+      "ru": "Перо"
+    },
+    {
+      "id": "minecraft:fermented_spider_eye",
+      "ru": "Ферментированный глаз паука"
+    },
+    {
+      "id": "minecraft:fern",
+      "ru": "Папоротник"
+    },
+    {
+      "id": "minecraft:filled_map",
+      "ru": "Заполненная карта"
+    },
+    {
+      "id": "minecraft:fire_charge",
+      "ru": "Пожарный залог"
+    },
+    {
+      "id": "minecraft:fire_coral",
+      "ru": "Огненная коралла"
+    },
+    {
+      "id": "minecraft:fire_coral_block",
+      "ru": "Пожарный коралловый блок"
+    },
+    {
+      "id": "minecraft:fire_coral_fan",
+      "ru": "Пожарный коралловый вентилятор"
+    },
+    {
+      "id": "minecraft:firework_rocket",
+      "ru": "Фейерверк ракета"
+    },
+    {
+      "id": "minecraft:firework_star",
+      "ru": "Звезда фейерверка"
+    },
+    {
+      "id": "minecraft:fishing_rod",
+      "ru": "Рыбалка"
+    },
+    {
+      "id": "minecraft:fletching_table",
+      "ru": "Таблица flettching"
+    },
+    {
+      "id": "minecraft:flint",
+      "ru": "Флинт"
+    },
+    {
+      "id": "minecraft:flint_and_steel",
+      "ru": "Кремень и сталь"
+    },
+    {
+      "id": "minecraft:flower_banner_pattern",
+      "ru": "Цветочный баннер"
+    },
+    {
+      "id": "minecraft:flower_pot",
+      "ru": "Цветочный горшок"
+    },
+    {
+      "id": "minecraft:flowering_azalea",
+      "ru": "Цветущая азалия"
+    },
+    {
+      "id": "minecraft:flowering_azalea_leaves",
+      "ru": "Цветующие листья азалии"
+    },
+    {
+      "id": "minecraft:friend_pottery_sherd",
+      "ru": "Друг керамика шерд"
+    },
+    {
+      "id": "minecraft:fox_spawn_egg",
+      "ru": "Fox spawn egg"
+    },
+    {
+      "id": "minecraft:frogspawn",
+      "ru": "Лягушечья икра"
+    },
+    {
+      "id": "minecraft:frog_spawn_egg",
+      "ru": "Лягушка породится яйцо"
+    },
+    {
+      "id": "minecraft:furnace",
+      "ru": "Печь"
+    },
+    {
+      "id": "minecraft:furnace_minecart",
+      "ru": "Печа minecart"
+    },
+    {
+      "id": "minecraft:ghast_spawn_egg",
+      "ru": "Агастресловая яйцо"
+    },
+    {
+      "id": "minecraft:ghast_tear",
+      "ru": "Главная слеза"
+    },
+    {
+      "id": "minecraft:gilded_blackstone",
+      "ru": "Позолоченный черный камень"
+    },
+    {
+      "id": "minecraft:glass",
+      "ru": "Стекло"
+    },
+    {
+      "id": "minecraft:glass_bottle",
+      "ru": "Стеклянная бутылка"
+    },
+    {
+      "id": "minecraft:glass_pane",
+      "ru": "Стеклянная панель"
+    },
+    {
+      "id": "minecraft:glistering_melon_slice",
+      "ru": "Глининговый ломтик дыни"
+    },
+    {
+      "id": "minecraft:globe_banner_pattern",
+      "ru": "Шаблон глобуса"
+    },
+    {
+      "id": "minecraft:glow_berries",
+      "ru": "Светящиеся ягоды"
+    },
+    {
+      "id": "minecraft:glow_ink_sac",
+      "ru": "Светящийся чернильный мешок"
+    },
+    {
+      "id": "minecraft:glow_item_frame",
+      "ru": "Светящийся элемент рамки"
+    },
+    {
+      "id": "minecraft:glow_lichen",
+      "ru": "Светящийся лишайник"
+    },
+    {
+      "id": "minecraft:glow_squid_spawn_egg",
+      "ru": "Яйцо светящегося кальмара нерести"
+    },
+    {
+      "id": "minecraft:glowstone",
+      "ru": "Сияющий камень"
+    },
+    {
+      "id": "minecraft:glowstone_dust",
+      "ru": "Светящаяся пыль"
+    },
+    {
+      "id": "minecraft:goat_horn",
+      "ru": "Козий рог"
+    },
+    {
+      "id": "minecraft:goat_spawn_egg",
+      "ru": "Козея нерестовая яйцо"
+    },
+    {
+      "id": "minecraft:gold_block",
+      "ru": "Золотой блок"
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "ru": "Золотое слиток"
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "ru": "Золотой самородка"
+    },
+    {
+      "id": "minecraft:gold_ore",
+      "ru": "Золотая руда"
+    },
+    {
+      "id": "minecraft:golden_apple",
+      "ru": "Золотое яблоко"
+    },
+    {
+      "id": "minecraft:golden_axe",
+      "ru": "Золотой топор"
+    },
+    {
+      "id": "minecraft:golden_boots",
+      "ru": "Золотые ботинки"
+    },
+    {
+      "id": "minecraft:golden_carrot",
+      "ru": "Золотая морковь"
+    },
+    {
+      "id": "minecraft:golden_chestplate",
+      "ru": "Золотой набор"
+    },
+    {
+      "id": "minecraft:golden_helmet",
+      "ru": "Золотой шлем"
+    },
+    {
+      "id": "minecraft:golden_hoe",
+      "ru": "Золотая мотыга"
+    },
+    {
+      "id": "minecraft:golden_horse_armor",
+      "ru": "Золотая лошадь броня"
+    },
+    {
+      "id": "minecraft:golden_leggings",
+      "ru": "Золотые леггинсы"
+    },
+    {
+      "id": "minecraft:golden_pickaxe",
+      "ru": "Золотой пик"
+    },
+    {
+      "id": "minecraft:golden_shovel",
+      "ru": "Золотая лопата"
+    },
+    {
+      "id": "minecraft:golden_sword",
+      "ru": "Золотой меч"
+    },
+    {
+      "id": "minecraft:granite",
+      "ru": "Гранит"
+    },
+    {
+      "id": "minecraft:granite_slab",
+      "ru": "Гранитная плита"
+    },
+    {
+      "id": "minecraft:granite_stairs",
+      "ru": "Гранитная лестница"
+    },
+    {
+      "id": "minecraft:granite_wall",
+      "ru": "Гранитная стена"
+    },
+    {
+      "id": "minecraft:short_grass",
+      "ru": "Короткая трава"
+    },
+    {
+      "id": "minecraft:grass_block",
+      "ru": "Травяной блок"
+    },
+    {
+      "id": "minecraft:gravel",
+      "ru": "Гравий"
+    },
+    {
+      "id": "minecraft:gray_banner",
+      "ru": "Серый баннер"
+    },
+    {
+      "id": "minecraft:gray_bed",
+      "ru": "Серая кровать"
+    },
+    {
+      "id": "minecraft:gray_candle",
+      "ru": "Серая свеча"
+    },
+    {
+      "id": "minecraft:gray_carpet",
+      "ru": "Серый ковер"
+    },
+    {
+      "id": "minecraft:gray_concrete",
+      "ru": "Серый бетон"
+    },
+    {
+      "id": "minecraft:gray_concrete_powder",
+      "ru": "Серый бетонный порошок"
+    },
+    {
+      "id": "minecraft:gray_dye",
+      "ru": "Серый краситель"
+    },
+    {
+      "id": "minecraft:gray_glazed_terracotta",
+      "ru": "Серый глазированная терракота"
+    },
+    {
+      "id": "minecraft:gray_shulker_box",
+      "ru": "Серый шулькер бокс"
+    },
+    {
+      "id": "minecraft:gray_stained_glass",
+      "ru": "Серый витраж"
+    },
+    {
+      "id": "minecraft:gray_stained_glass_pane",
+      "ru": "Серый вилярный стеклянный панель"
+    },
+    {
+      "id": "minecraft:gray_terracotta",
+      "ru": "Серый терракота"
+    },
+    {
+      "id": "minecraft:gray_wool",
+      "ru": "Серая шерсть"
+    },
+    {
+      "id": "minecraft:green_banner",
+      "ru": "Зеленый баннер"
+    },
+    {
+      "id": "minecraft:green_bed",
+      "ru": "Зеленая кровать"
+    },
+    {
+      "id": "minecraft:green_candle",
+      "ru": "Зеленая свеча"
+    },
+    {
+      "id": "minecraft:green_carpet",
+      "ru": "Зеленый ковер"
+    },
+    {
+      "id": "minecraft:green_concrete",
+      "ru": "Зеленый бетон"
+    },
+    {
+      "id": "minecraft:green_concrete_powder",
+      "ru": "Зеленый бетонный порошок"
+    },
+    {
+      "id": "minecraft:green_dye",
+      "ru": "Зеленый краситель"
+    },
+    {
+      "id": "minecraft:green_glazed_terracotta",
+      "ru": "Зеленая глазурная терракота"
+    },
+    {
+      "id": "minecraft:green_shulker_box",
+      "ru": "Зеленая коробка шулькера"
+    },
+    {
+      "id": "minecraft:green_stained_glass",
+      "ru": "Зеленое витражи"
+    },
+    {
+      "id": "minecraft:green_stained_glass_pane",
+      "ru": "Зеленая витража"
+    },
+    {
+      "id": "minecraft:green_terracotta",
+      "ru": "Зеленая терракота"
+    },
+    {
+      "id": "minecraft:green_wool",
+      "ru": "Зеленая шерсть"
+    },
+    {
+      "id": "minecraft:grindstone",
+      "ru": "Точильный камень"
+    },
+    {
+      "id": "minecraft:guardian_spawn_egg",
+      "ru": "Гардиан нерестовано яйцо"
+    },
+    {
+      "id": "minecraft:gunpowder",
+      "ru": "Порох"
+    },
+    {
+      "id": "minecraft:hanging_roots",
+      "ru": "Висящие корни"
+    },
+    {
+      "id": "minecraft:hay_block",
+      "ru": "Сеновой блок"
+    },
+    {
+      "id": "minecraft:heart_of_the_sea",
+      "ru": "Сердце моря"
+    },
+    {
+      "id": "minecraft:heart_pottery_sherd",
+      "ru": "Керамика сердца шерд"
+    },
+    {
+      "id": "minecraft:heartbreak_pottery_sherd",
+      "ru": "Сердисная керамика шерд"
+    },
+    {
+      "id": "minecraft:heavy_weighted_pressure_plate",
+      "ru": "Тяжелое взвешенное давление"
+    },
+    {
+      "id": "minecraft:hoglin_spawn_egg",
+      "ru": "Хоглин нерестовано яйцо"
+    },
+    {
+      "id": "minecraft:honey_block",
+      "ru": "Медовый блок"
+    },
+    {
+      "id": "minecraft:honey_bottle",
+      "ru": "Медовая бутылка"
+    },
+    {
+      "id": "minecraft:honeycomb",
+      "ru": "Соты"
+    },
+    {
+      "id": "minecraft:honeycomb_block",
+      "ru": "Сотовой блок"
+    },
+    {
+      "id": "minecraft:hopper",
+      "ru": "Бункер"
+    },
+    {
+      "id": "minecraft:hopper_minecart",
+      "ru": "Хоппер minecart"
+    },
+    {
+      "id": "minecraft:horn_coral",
+      "ru": "Рог коралл"
+    },
+    {
+      "id": "minecraft:horn_coral_block",
+      "ru": "Рог -коралловый блок"
+    },
+    {
+      "id": "minecraft:horn_coral_fan",
+      "ru": "Хорн корал фан"
+    },
+    {
+      "id": "minecraft:horse_spawn_egg",
+      "ru": "Яйцо -лошадь"
+    },
+    {
+      "id": "minecraft:host_armor_trim_smithing_template",
+      "ru": "Шаблон смазания до брони"
+    },
+    {
+      "id": "minecraft:howl_pottery_sherd",
+      "ru": "Хоул керамика шерд"
+    },
+    {
+      "id": "minecraft:husk_spawn_egg",
+      "ru": "Шелуха нажато яйцо"
+    },
+    {
+      "id": "minecraft:ice",
+      "ru": "Лед"
+    },
+    {
+      "id": "minecraft:infested_chiseled_stone_bricks",
+      "ru": "Заполненные точковые каменные кирпичи"
+    },
+    {
+      "id": "minecraft:infested_cobblestone",
+      "ru": "Зараженный булыжник"
+    },
+    {
+      "id": "minecraft:infested_cracked_stone_bricks",
+      "ru": "Зараженные потрескавшие каменные кирпичи"
+    },
+    {
+      "id": "minecraft:infested_deepslate",
+      "ru": "Зараженная глубина"
+    },
+    {
+      "id": "minecraft:infested_mossy_stone_bricks",
+      "ru": "Зараженные мшистые каменные кирпичи"
+    },
+    {
+      "id": "minecraft:infested_stone",
+      "ru": "Зараженный камень"
+    },
+    {
+      "id": "minecraft:infested_stone_bricks",
+      "ru": "Зараженные каменные кирпичи"
+    },
+    {
+      "id": "minecraft:ink_sac",
+      "ru": "Чернильный мешок"
+    },
+    {
+      "id": "minecraft:iron_axe",
+      "ru": "Железный топор"
+    },
+    {
+      "id": "minecraft:iron_bars",
+      "ru": "Железные батончики"
+    },
+    {
+      "id": "minecraft:iron_block",
+      "ru": "Железный блок"
+    },
+    {
+      "id": "minecraft:iron_boots",
+      "ru": "Железные ботинки"
+    },
+    {
+      "id": "minecraft:iron_chestplate",
+      "ru": "Железный набор"
+    },
+    {
+      "id": "minecraft:iron_door",
+      "ru": "Железная дверь"
+    },
+    {
+      "id": "minecraft:iron_helmet",
+      "ru": "Железный шлем"
+    },
+    {
+      "id": "minecraft:iron_hoe",
+      "ru": "Железная мотыга"
+    },
+    {
+      "id": "minecraft:iron_horse_armor",
+      "ru": "Железная лошадь броня"
+    },
+    {
+      "id": "minecraft:iron_ingot",
+      "ru": "Железный слиток"
+    },
+    {
+      "id": "minecraft:iron_leggings",
+      "ru": "Железные леггинсы"
+    },
+    {
+      "id": "minecraft:iron_nugget",
+      "ru": "Железный самородка"
+    },
+    {
+      "id": "minecraft:iron_ore",
+      "ru": "Железная руда"
+    },
+    {
+      "id": "minecraft:iron_pickaxe",
+      "ru": "Железный пик"
+    },
+    {
+      "id": "minecraft:iron_shovel",
+      "ru": "Железная лопата"
+    },
+    {
+      "id": "minecraft:iron_sword",
+      "ru": "Железный меч"
+    },
+    {
+      "id": "minecraft:iron_trapdoor",
+      "ru": "Железный ловушка"
+    },
+    {
+      "id": "minecraft:item_frame",
+      "ru": "Предмет кадр"
+    },
+    {
+      "id": "minecraft:jack_o_lantern",
+      "ru": "Джек о фонарь"
+    },
+    {
+      "id": "minecraft:jigsaw",
+      "ru": "Запотечный"
+    },
+    {
+      "id": "minecraft:jukebox",
+      "ru": "Мужичный автомат"
+    },
+    {
+      "id": "minecraft:jungle_boat",
+      "ru": "Лодка джунглей"
+    },
+    {
+      "id": "minecraft:jungle_button",
+      "ru": "Кнопка джунглей"
+    },
+    {
+      "id": "minecraft:jungle_chest_boat",
+      "ru": "Лодка для сундука джунглей"
+    },
+    {
+      "id": "minecraft:jungle_door",
+      "ru": "Дверь джунглей"
+    },
+    {
+      "id": "minecraft:jungle_fence",
+      "ru": "Забор джунглей"
+    },
+    {
+      "id": "minecraft:jungle_fence_gate",
+      "ru": "Ворота ограждения джунглей"
+    },
+    {
+      "id": "minecraft:jungle_hanging_sign",
+      "ru": "Знак висящих джунглей"
+    },
+    {
+      "id": "minecraft:jungle_leaves",
+      "ru": "Джунгли уходят"
+    },
+    {
+      "id": "minecraft:jungle_log",
+      "ru": "Журнал джунглей"
+    },
+    {
+      "id": "minecraft:jungle_planks",
+      "ru": "Джунгливые доски"
+    },
+    {
+      "id": "minecraft:jungle_pressure_plate",
+      "ru": "Пластина давления в джунглях"
+    },
+    {
+      "id": "minecraft:jungle_sapling",
+      "ru": "Джунгли саженцы"
+    },
+    {
+      "id": "minecraft:jungle_sign",
+      "ru": "Знак джунглей"
+    },
+    {
+      "id": "minecraft:jungle_slab",
+      "ru": "Плита джунглей"
+    },
+    {
+      "id": "minecraft:jungle_stairs",
+      "ru": "Джунгли лестницы"
+    },
+    {
+      "id": "minecraft:jungle_trapdoor",
+      "ru": "Джунгл ллюс"
+    },
+    {
+      "id": "minecraft:jungle_wood",
+      "ru": "Джунгли дерево"
+    },
+    {
+      "id": "minecraft:kelp",
+      "ru": "Охранять"
+    },
+    {
+      "id": "minecraft:knowledge_book",
+      "ru": "Книга знаний"
+    },
+    {
+      "id": "minecraft:ladder",
+      "ru": "Лестница"
+    },
+    {
+      "id": "minecraft:lantern",
+      "ru": "Фонарь"
+    },
+    {
+      "id": "minecraft:lapis_block",
+      "ru": "Lapis block"
+    },
+    {
+      "id": "minecraft:lapis_lazuli",
+      "ru": "Лазурит"
+    },
+    {
+      "id": "minecraft:lapis_ore",
+      "ru": "Lapis ore"
+    },
+    {
+      "id": "minecraft:large_amethyst_bud",
+      "ru": "Большой аметист"
+    },
+    {
+      "id": "minecraft:large_fern",
+      "ru": "Большой папоротник"
+    },
+    {
+      "id": "minecraft:lava_bucket",
+      "ru": "Лава ведро"
+    },
+    {
+      "id": "minecraft:lead",
+      "ru": "Вести"
+    },
+    {
+      "id": "minecraft:leather",
+      "ru": "Кожа"
+    },
+    {
+      "id": "minecraft:leather_boots",
+      "ru": "Кожаные ботинки"
+    },
+    {
+      "id": "minecraft:leather_chestplate",
+      "ru": "Кожаный набор"
+    },
+    {
+      "id": "minecraft:leather_helmet",
+      "ru": "Кожаный шлем"
+    },
+    {
+      "id": "minecraft:leather_horse_armor",
+      "ru": "Кожаная лошадь броня"
+    },
+    {
+      "id": "minecraft:leather_leggings",
+      "ru": "Кожаные леггинсы"
+    },
+    {
+      "id": "minecraft:lectern",
+      "ru": "Левша"
+    },
+    {
+      "id": "minecraft:lever",
+      "ru": "Рычаг"
+    },
+    {
+      "id": "minecraft:light",
+      "ru": "Свет"
+    },
+    {
+      "id": "minecraft:light_blue_banner",
+      "ru": "Светло -голубой баннер"
+    },
+    {
+      "id": "minecraft:light_blue_bed",
+      "ru": "Голубая кровать"
+    },
+    {
+      "id": "minecraft:light_blue_candle",
+      "ru": "Светло -голубая свеча"
+    },
+    {
+      "id": "minecraft:light_blue_carpet",
+      "ru": "Голубой ковер"
+    },
+    {
+      "id": "minecraft:light_blue_concrete",
+      "ru": "Светло -голубой бетон"
+    },
+    {
+      "id": "minecraft:light_blue_concrete_powder",
+      "ru": "Светло -голубой бетонный порошок"
+    },
+    {
+      "id": "minecraft:light_blue_dye",
+      "ru": "Светло -голубой краситель"
+    },
+    {
+      "id": "minecraft:light_blue_glazed_terracotta",
+      "ru": "Голубая глазированная терракота"
+    },
+    {
+      "id": "minecraft:light_blue_shulker_box",
+      "ru": "Светло -голубой коробка"
+    },
+    {
+      "id": "minecraft:light_blue_stained_glass",
+      "ru": "Светло -голубо"
+    },
+    {
+      "id": "minecraft:light_blue_stained_glass_pane",
+      "ru": "Светло -голубой витраж"
+    },
+    {
+      "id": "minecraft:light_blue_terracotta",
+      "ru": "Голубая терракота"
+    },
+    {
+      "id": "minecraft:light_blue_wool",
+      "ru": "Голубая шерсть"
+    },
+    {
+      "id": "minecraft:light_gray_banner",
+      "ru": "Светло -серый баннер"
+    },
+    {
+      "id": "minecraft:light_gray_bed",
+      "ru": "Светло -серая кровать"
+    },
+    {
+      "id": "minecraft:light_gray_candle",
+      "ru": "Светло -серая свеча"
+    },
+    {
+      "id": "minecraft:light_gray_carpet",
+      "ru": "Светло -серый ковер"
+    },
+    {
+      "id": "minecraft:light_gray_concrete",
+      "ru": "Светло -серый бетон"
+    },
+    {
+      "id": "minecraft:light_gray_concrete_powder",
+      "ru": "Светло -серый бетонный порошок"
+    },
+    {
+      "id": "minecraft:light_gray_dye",
+      "ru": "Светло -серый краситель"
+    },
+    {
+      "id": "minecraft:light_gray_glazed_terracotta",
+      "ru": "Светло -серый глазированная терракота"
+    },
+    {
+      "id": "minecraft:light_gray_shulker_box",
+      "ru": "Светло -серая коробка shulker"
+    },
+    {
+      "id": "minecraft:light_gray_stained_glass",
+      "ru": "Светло -серого витража"
+    },
+    {
+      "id": "minecraft:light_gray_stained_glass_pane",
+      "ru": "Светло -серого витража"
+    },
+    {
+      "id": "minecraft:light_gray_terracotta",
+      "ru": "Свето серая терракота"
+    },
+    {
+      "id": "minecraft:light_gray_wool",
+      "ru": "Светло -серая шерсть"
+    },
+    {
+      "id": "minecraft:light_weighted_pressure_plate",
+      "ru": "Пластина с легким взвешенным давлением"
+    },
+    {
+      "id": "minecraft:lightning_rod",
+      "ru": "Молния"
+    },
+    {
+      "id": "minecraft:lilac",
+      "ru": "Сирень"
+    },
+    {
+      "id": "minecraft:lily_of_the_valley",
+      "ru": "Ландыш"
+    },
+    {
+      "id": "minecraft:lily_pad",
+      "ru": "Лили прокладка"
+    },
+    {
+      "id": "minecraft:lime_banner",
+      "ru": "Известный баннер"
+    },
+    {
+      "id": "minecraft:lime_bed",
+      "ru": "Светловая кровать"
+    },
+    {
+      "id": "minecraft:lime_candle",
+      "ru": "Свеча извести"
+    },
+    {
+      "id": "minecraft:lime_carpet",
+      "ru": "Лайм -ковер"
+    },
+    {
+      "id": "minecraft:lime_concrete",
+      "ru": "Извести бетон"
+    },
+    {
+      "id": "minecraft:lime_concrete_powder",
+      "ru": "Извести бетонный порошок"
+    },
+    {
+      "id": "minecraft:lime_dye",
+      "ru": "Лайм -краситель"
+    },
+    {
+      "id": "minecraft:lime_glazed_terracotta",
+      "ru": "Лаймовая глазированная терракота"
+    },
+    {
+      "id": "minecraft:lime_shulker_box",
+      "ru": "Lime shulker box"
+    },
+    {
+      "id": "minecraft:lime_stained_glass",
+      "ru": "Извести витражи"
+    },
+    {
+      "id": "minecraft:lime_stained_glass_pane",
+      "ru": "Витража с лаймом"
+    },
+    {
+      "id": "minecraft:lime_terracotta",
+      "ru": "Лайм терракота"
+    },
+    {
+      "id": "minecraft:lime_wool",
+      "ru": "Извести шерсть"
+    },
+    {
+      "id": "minecraft:lingering_potion",
+      "ru": "Затяжное зелье"
+    },
+    {
+      "id": "minecraft:llama_spawn_egg",
+      "ru": "Лама нерестовано яйцо"
+    },
+    {
+      "id": "minecraft:lodestone",
+      "ru": "Лодан"
+    },
+    {
+      "id": "minecraft:loom",
+      "ru": "Ткацкий станок"
+    },
+    {
+      "id": "minecraft:magenta_banner",
+      "ru": "Пурпурный баннер"
+    },
+    {
+      "id": "minecraft:magenta_bed",
+      "ru": "Пурпурный кровать"
+    },
+    {
+      "id": "minecraft:magenta_candle",
+      "ru": "Пурпурная свеча"
+    },
+    {
+      "id": "minecraft:magenta_carpet",
+      "ru": "Пурпурный ковер"
+    },
+    {
+      "id": "minecraft:magenta_concrete",
+      "ru": "Пурпурный бетон"
+    },
+    {
+      "id": "minecraft:magenta_concrete_powder",
+      "ru": "Пурпурный бетонный порошок"
+    },
+    {
+      "id": "minecraft:magenta_dye",
+      "ru": "Пурпурный краситель"
+    },
+    {
+      "id": "minecraft:magenta_glazed_terracotta",
+      "ru": "Пурпурная глазированная терракота"
+    },
+    {
+      "id": "minecraft:magenta_shulker_box",
+      "ru": "Magenta shulker box"
+    },
+    {
+      "id": "minecraft:magenta_stained_glass",
+      "ru": "Пурпурный витраж"
+    },
+    {
+      "id": "minecraft:magenta_stained_glass_pane",
+      "ru": "Пурпурный витраж"
+    },
+    {
+      "id": "minecraft:magenta_terracotta",
+      "ru": "Пурпурный терракотта"
+    },
+    {
+      "id": "minecraft:magenta_wool",
+      "ru": "Пурпурная шерсть"
+    },
+    {
+      "id": "minecraft:magma_block",
+      "ru": "Магма -блок"
+    },
+    {
+      "id": "minecraft:magma_cream",
+      "ru": "Магма -крем"
+    },
+    {
+      "id": "minecraft:magma_cube_spawn_egg",
+      "ru": "Яйцо магмы кубика"
+    },
+    {
+      "id": "minecraft:mangrove_boat",
+      "ru": "Мангровая лодка"
+    },
+    {
+      "id": "minecraft:mangrove_button",
+      "ru": "Кнопка мангровой деревни"
+    },
+    {
+      "id": "minecraft:mangrove_chest_boat",
+      "ru": "Мангровая лодка для груди"
+    },
+    {
+      "id": "minecraft:mangrove_door",
+      "ru": "Мангровая дверь"
+    },
+    {
+      "id": "minecraft:mangrove_fence",
+      "ru": "Мангровый забор"
+    },
+    {
+      "id": "minecraft:mangrove_fence_gate",
+      "ru": "Мангровые ворота забора"
+    },
+    {
+      "id": "minecraft:mangrove_hanging_sign",
+      "ru": "Знак мангрового дерева"
+    },
+    {
+      "id": "minecraft:mangrove_leaves",
+      "ru": "Мангровые деревья листья"
+    },
+    {
+      "id": "minecraft:mangrove_log",
+      "ru": "Мангровой журнал"
+    },
+    {
+      "id": "minecraft:mangrove_planks",
+      "ru": "Мангровые доски"
+    },
+    {
+      "id": "minecraft:mangrove_pressure_plate",
+      "ru": "Мангровая давление"
+    },
+    {
+      "id": "minecraft:mangrove_propagule",
+      "ru": "Мангровая пропагула"
+    },
+    {
+      "id": "minecraft:mangrove_roots",
+      "ru": "Мангровые корни"
+    },
+    {
+      "id": "minecraft:mangrove_sign",
+      "ru": "Знак мангрового дерева"
+    },
+    {
+      "id": "minecraft:mangrove_slab",
+      "ru": "Мангровая плита"
+    },
+    {
+      "id": "minecraft:mangrove_stairs",
+      "ru": "Мангровая лестница"
+    },
+    {
+      "id": "minecraft:mangrove_trapdoor",
+      "ru": "Мангровой люк"
+    },
+    {
+      "id": "minecraft:mangrove_wood",
+      "ru": "Мангровое дерево"
+    },
+    {
+      "id": "minecraft:map",
+      "ru": "Карта"
+    },
+    {
+      "id": "minecraft:medium_amethyst_bud",
+      "ru": "Средний аметист бутон"
+    },
+    {
+      "id": "minecraft:melon",
+      "ru": "Дыня"
+    },
+    {
+      "id": "minecraft:melon_seeds",
+      "ru": "Семена дыни"
+    },
+    {
+      "id": "minecraft:melon_slice",
+      "ru": "Молон налезный"
+    },
+    {
+      "id": "minecraft:milk_bucket",
+      "ru": "Ведро с молоком"
+    },
+    {
+      "id": "minecraft:minecart",
+      "ru": "Minecart"
+    },
+    {
+      "id": "minecraft:miner_pottery_sherd",
+      "ru": "Шахтер керамика шерд"
+    },
+    {
+      "id": "minecraft:mojang_banner_pattern",
+      "ru": "Можанг баннер паттерн"
+    },
+    {
+      "id": "minecraft:mooshroom_spawn_egg",
+      "ru": "Mooshroom spawn egg"
+    },
+    {
+      "id": "minecraft:moss_block",
+      "ru": "Мох блок"
+    },
+    {
+      "id": "minecraft:moss_carpet",
+      "ru": "Мос ковер"
+    },
+    {
+      "id": "minecraft:mossy_cobblestone",
+      "ru": "Мошевый булыжник"
+    },
+    {
+      "id": "minecraft:mossy_cobblestone_slab",
+      "ru": "Мошевая булыжная плита"
+    },
+    {
+      "id": "minecraft:mossy_cobblestone_stairs",
+      "ru": "Мошевая булыжная лестница"
+    },
+    {
+      "id": "minecraft:mossy_cobblestone_wall",
+      "ru": "Мошевая булыжная стена"
+    },
+    {
+      "id": "minecraft:mossy_stone_brick_slab",
+      "ru": "Моховая кирпичная плита"
+    },
+    {
+      "id": "minecraft:mossy_stone_brick_stairs",
+      "ru": "Мошевая каменная кирпичная лестница"
+    },
+    {
+      "id": "minecraft:mossy_stone_brick_wall",
+      "ru": "Моховая каменная кирпичная стена"
+    },
+    {
+      "id": "minecraft:mossy_stone_bricks",
+      "ru": "Мосси -каменные кирпичи"
+    },
+    {
+      "id": "minecraft:mourner_pottery_sherd",
+      "ru": "Скорбящий керамика шерд"
+    },
+    {
+      "id": "minecraft:mud",
+      "ru": "Грязь"
+    },
+    {
+      "id": "minecraft:muddy_mangrove_roots",
+      "ru": "Грязные мангровые корни"
+    },
+    {
+      "id": "minecraft:mule_spawn_egg",
+      "ru": "Мул нерестовано яйцо"
+    },
+    {
+      "id": "minecraft:mushroom_stem",
+      "ru": "Грибной стебель"
+    },
+    {
+      "id": "minecraft:mushroom_stew",
+      "ru": "Грибная тушеное мясо"
+    },
+    {
+      "id": "minecraft:music_disc_5",
+      "ru": "Музыкальный диск 5"
+    },
+    {
+      "id": "minecraft:music_disc_11",
+      "ru": "Музыкальный диск 11"
+    },
+    {
+      "id": "minecraft:music_disc_13",
+      "ru": "Музыкальный диск 13"
+    },
+    {
+      "id": "minecraft:music_disc_blocks",
+      "ru": "Музыкальный диск блоки"
+    },
+    {
+      "id": "minecraft:music_disc_cat",
+      "ru": "Музыкальный диск кошка"
+    },
+    {
+      "id": "minecraft:music_disc_chirp",
+      "ru": "Музыкальный диск чирп"
+    },
+    {
+      "id": "minecraft:music_disc_far",
+      "ru": "Музыкальный диск далеко"
+    },
+    {
+      "id": "minecraft:music_disc_mall",
+      "ru": "Music disc mall"
+    },
+    {
+      "id": "minecraft:music_disc_mellohi",
+      "ru": "Музыкальный диск mellohi"
+    },
+    {
+      "id": "minecraft:music_disc_pigstep",
+      "ru": "Музыкальный диск pigstep"
+    },
+    {
+      "id": "minecraft:music_disc_relic",
+      "ru": "Музыкальный диск relic"
+    },
+    {
+      "id": "minecraft:music_disc_stal",
+      "ru": "Музыкальный диск"
+    },
+    {
+      "id": "minecraft:music_disc_strad",
+      "ru": "Музыкальный диск strad"
+    },
+    {
+      "id": "minecraft:music_disc_wait",
+      "ru": "Музыкальный диск ждите"
+    },
+    {
+      "id": "minecraft:music_disc_ward",
+      "ru": "Музыкальный диск уорд"
+    },
+    {
+      "id": "minecraft:mutton",
+      "ru": "Баранина"
+    },
+    {
+      "id": "minecraft:mycelium",
+      "ru": "Мицелий"
+    },
+    {
+      "id": "minecraft:name_tag",
+      "ru": "Имя тег"
+    },
+    {
+      "id": "minecraft:nautilus_shell",
+      "ru": "Nautilus shell"
+    },
+    {
+      "id": "minecraft:nether_brick",
+      "ru": "Нижний кирпич"
+    },
+    {
+      "id": "minecraft:nether_brick_fence",
+      "ru": "Нитерский кирпичный забор"
+    },
+    {
+      "id": "minecraft:nether_brick_slab",
+      "ru": "Плотная кирпичная плита"
+    },
+    {
+      "id": "minecraft:nether_brick_stairs",
+      "ru": "Нетейская кирпичная лестница"
+    },
+    {
+      "id": "minecraft:nether_brick_wall",
+      "ru": "Нитерская кирпичная стена"
+    },
+    {
+      "id": "minecraft:nether_bricks",
+      "ru": "Нету -кирпичи"
+    },
+    {
+      "id": "minecraft:nether_gold_ore",
+      "ru": "Нитерская золотая руда"
+    },
+    {
+      "id": "minecraft:nether_quartz_ore",
+      "ru": "Кварцевая руда"
+    },
+    {
+      "id": "minecraft:nether_sprouts",
+      "ru": "Проблаки"
+    },
+    {
+      "id": "minecraft:nether_star",
+      "ru": "Nether star"
+    },
+    {
+      "id": "minecraft:nether_wart",
+      "ru": "Nether wart"
+    },
+    {
+      "id": "minecraft:nether_wart_block",
+      "ru": "Nether wart block"
+    },
+    {
+      "id": "minecraft:netherite_axe",
+      "ru": "Нефитный топор"
+    },
+    {
+      "id": "minecraft:netherite_block",
+      "ru": "Нефитный блок"
+    },
+    {
+      "id": "minecraft:netherite_boots",
+      "ru": "Нефитные ботинки"
+    },
+    {
+      "id": "minecraft:netherite_chestplate",
+      "ru": "Нефитный нагрузчик"
+    },
+    {
+      "id": "minecraft:netherite_helmet",
+      "ru": "Нефитный шлем"
+    },
+    {
+      "id": "minecraft:netherite_hoe",
+      "ru": "Нефитный мотыга"
+    },
+    {
+      "id": "minecraft:netherite_ingot",
+      "ru": "Нефитный слиток"
+    },
+    {
+      "id": "minecraft:netherite_leggings",
+      "ru": "Нефитные леггинсы"
+    },
+    {
+      "id": "minecraft:netherite_pickaxe",
+      "ru": "Нефитный пикса"
+    },
+    {
+      "id": "minecraft:netherite_scrap",
+      "ru": "Нефитный лом"
+    },
+    {
+      "id": "minecraft:netherite_shovel",
+      "ru": "Нефитная лопата"
+    },
+    {
+      "id": "minecraft:netherite_sword",
+      "ru": "Нефитный меч"
+    },
+    {
+      "id": "minecraft:netherite_upgrade_smithing_template",
+      "ru": "Нефитный шаблон обновления"
+    },
+    {
+      "id": "minecraft:netherrack",
+      "ru": "Netherrack"
+    },
+    {
+      "id": "minecraft:note_block",
+      "ru": "Примечание блок"
+    },
+    {
+      "id": "minecraft:oak_boat",
+      "ru": "Дубовая лодка"
+    },
+    {
+      "id": "minecraft:oak_button",
+      "ru": "Дубовая кнопка"
+    },
+    {
+      "id": "minecraft:oak_chest_boat",
+      "ru": "Дубовая грудная лодка"
+    },
+    {
+      "id": "minecraft:oak_door",
+      "ru": "Дубовая дверь"
+    },
+    {
+      "id": "minecraft:oak_fence",
+      "ru": "Дубовый забор"
+    },
+    {
+      "id": "minecraft:oak_fence_gate",
+      "ru": "Дубовые ворота"
+    },
+    {
+      "id": "minecraft:oak_hanging_sign",
+      "ru": "Дуб висящий знак"
+    },
+    {
+      "id": "minecraft:oak_leaves",
+      "ru": "Дубовые листья"
+    },
+    {
+      "id": "minecraft:oak_log",
+      "ru": "Дубовый журнал"
+    },
+    {
+      "id": "minecraft:oak_planks",
+      "ru": "Дубовые доски"
+    },
+    {
+      "id": "minecraft:oak_pressure_plate",
+      "ru": "Пластина давления в дуба"
+    },
+    {
+      "id": "minecraft:oak_sapling",
+      "ru": "Дубовый саженец"
+    },
+    {
+      "id": "minecraft:oak_sign",
+      "ru": "Дубовый знак"
+    },
+    {
+      "id": "minecraft:oak_slab",
+      "ru": "Дубовая плита"
+    },
+    {
+      "id": "minecraft:oak_stairs",
+      "ru": "Дубовая лестница"
+    },
+    {
+      "id": "minecraft:oak_trapdoor",
+      "ru": "Дубовая ловушка"
+    },
+    {
+      "id": "minecraft:oak_wood",
+      "ru": "Дубовое дерево"
+    },
+    {
+      "id": "minecraft:observer",
+      "ru": "Наблюдатель"
+    },
+    {
+      "id": "minecraft:obsidian",
+      "ru": "Обсидиан"
+    },
+    {
+      "id": "minecraft:ocelot_spawn_egg",
+      "ru": "Оцелот появляется яйцо"
+    },
+    {
+      "id": "minecraft:ochre_froglight",
+      "ru": "Охер лягут"
+    },
+    {
+      "id": "minecraft:orange_banner",
+      "ru": "Апельсиновый баннер"
+    },
+    {
+      "id": "minecraft:orange_bed",
+      "ru": "Оранжевая кровать"
+    },
+    {
+      "id": "minecraft:orange_candle",
+      "ru": "Оранжевая свеча"
+    },
+    {
+      "id": "minecraft:orange_carpet",
+      "ru": "Оранжевый ковер"
+    },
+    {
+      "id": "minecraft:orange_concrete",
+      "ru": "Оранжевый бетон"
+    },
+    {
+      "id": "minecraft:orange_concrete_powder",
+      "ru": "Оранжевый бетонный порошок"
+    },
+    {
+      "id": "minecraft:orange_dye",
+      "ru": "Оранжевый краситель"
+    },
+    {
+      "id": "minecraft:orange_glazed_terracotta",
+      "ru": "Оранжевая глазированная терракота"
+    },
+    {
+      "id": "minecraft:orange_shulker_box",
+      "ru": "Оранжевая коробка"
+    },
+    {
+      "id": "minecraft:orange_stained_glass",
+      "ru": "Оранжевый витраж"
+    },
+    {
+      "id": "minecraft:orange_stained_glass_pane",
+      "ru": "Оранжевый витраж"
+    },
+    {
+      "id": "minecraft:orange_terracotta",
+      "ru": "Оранжевая терракота"
+    },
+    {
+      "id": "minecraft:orange_tulip",
+      "ru": "Оранжевый тюльпан"
+    },
+    {
+      "id": "minecraft:orange_wool",
+      "ru": "Оранжевая шерсть"
+    },
+    {
+      "id": "minecraft:oxeye_daisy",
+      "ru": "Оксей дейзи"
+    },
+    {
+      "id": "minecraft:oxidized_copper",
+      "ru": "Окисленная медь"
+    },
+    {
+      "id": "minecraft:oxidized_cut_copper",
+      "ru": "Окисленная срезанная медь"
+    },
+    {
+      "id": "minecraft:oxidized_cut_copper_slab",
+      "ru": "Окисленная медная плита"
+    },
+    {
+      "id": "minecraft:oxidized_cut_copper_stairs",
+      "ru": "Окисленная медная лестница"
+    },
+    {
+      "id": "minecraft:packed_ice",
+      "ru": "Упакованный лед"
+    },
+    {
+      "id": "minecraft:painting",
+      "ru": "Рисование"
+    },
+    {
+      "id": "minecraft:panda_spawn_egg",
+      "ru": "Панда порождает яйцо"
+    },
+    {
+      "id": "minecraft:paper",
+      "ru": "Бумага"
+    },
+    {
+      "id": "minecraft:parrot_spawn_egg",
+      "ru": "Попугая нерестовочное яйцо"
+    },
+    {
+      "id": "minecraft:pearlescent_froglight",
+      "ru": "Перлелевая лягушка"
+    },
+    {
+      "id": "minecraft:peony",
+      "ru": "Пион"
+    },
+    {
+      "id": "minecraft:petrified_oak_slab",
+      "ru": "Окаменечная дубовая плита"
+    },
+    {
+      "id": "minecraft:phantom_membrane",
+      "ru": "Призрачная мембрана"
+    },
+    {
+      "id": "minecraft:phantom_spawn_egg",
+      "ru": "Призрачное яйцо"
+    },
+    {
+      "id": "minecraft:pig_spawn_egg",
+      "ru": "Яйцо -свиньи"
+    },
+    {
+      "id": "minecraft:piglin_banner_pattern",
+      "ru": "Пиглинский баннер"
+    },
+    {
+      "id": "minecraft:piglin_brute_spawn_egg",
+      "ru": "Яйцо -грубый пиглин"
+    },
+    {
+      "id": "minecraft:piglin_spawn_egg",
+      "ru": "Пиглин нерестовано яйцо"
+    },
+    {
+      "id": "minecraft:pillager_spawn_egg",
+      "ru": "Pillager появляется яйцо"
+    },
+    {
+      "id": "minecraft:pink_banner",
+      "ru": "Розовый баннер"
+    },
+    {
+      "id": "minecraft:pink_bed",
+      "ru": "Розовая кровать"
+    },
+    {
+      "id": "minecraft:pink_candle",
+      "ru": "Розовая свеча"
+    },
+    {
+      "id": "minecraft:pink_carpet",
+      "ru": "Розовый ковер"
+    },
+    {
+      "id": "minecraft:pink_concrete",
+      "ru": "Розовый бетон"
+    },
+    {
+      "id": "minecraft:pink_concrete_powder",
+      "ru": "Розовый бетонный порошок"
+    },
+    {
+      "id": "minecraft:pink_dye",
+      "ru": "Розовый краситель"
+    },
+    {
+      "id": "minecraft:pink_glazed_terracotta",
+      "ru": "Розовая глазурованная терракота"
+    },
+    {
+      "id": "minecraft:pink_petals",
+      "ru": "Розовые лепестки"
+    },
+    {
+      "id": "minecraft:pink_shulker_box",
+      "ru": "Розовая коробка шулькера"
+    },
+    {
+      "id": "minecraft:pink_stained_glass",
+      "ru": "Розовый витраж"
+    },
+    {
+      "id": "minecraft:pink_stained_glass_pane",
+      "ru": "Розовый витраж"
+    },
+    {
+      "id": "minecraft:pink_terracotta",
+      "ru": "Розовая терракота"
+    },
+    {
+      "id": "minecraft:pink_tulip",
+      "ru": "Розовый тюльпан"
+    },
+    {
+      "id": "minecraft:pink_wool",
+      "ru": "Розовая шерсть"
+    },
+    {
+      "id": "minecraft:piston",
+      "ru": "Поршень"
+    },
+    {
+      "id": "minecraft:pitcher_plant",
+      "ru": "Кувшин завод"
+    },
+    {
+      "id": "minecraft:pitcher_pod",
+      "ru": "Кувшин капсул"
+    },
+    {
+      "id": "minecraft:player_head",
+      "ru": "Игрок голова"
+    },
+    {
+      "id": "minecraft:plenty_pottery_sherd",
+      "ru": "Много гончарного шерда"
+    },
+    {
+      "id": "minecraft:podzol",
+      "ru": "Подзол"
+    },
+    {
+      "id": "minecraft:pointed_dripstone",
+      "ru": "Упомянутый капельный камень"
+    },
+    {
+      "id": "minecraft:poisonous_potato",
+      "ru": "Ядовитый картофель"
+    },
+    {
+      "id": "minecraft:polar_bear_spawn_egg",
+      "ru": "Яйцо белого медведя."
+    },
+    {
+      "id": "minecraft:polished_andesite",
+      "ru": "Полированный андезит"
+    },
+    {
+      "id": "minecraft:polished_andesite_slab",
+      "ru": "Полированная андезитная плита"
+    },
+    {
+      "id": "minecraft:polished_andesite_stairs",
+      "ru": "Полированная андезитная лестница"
+    },
+    {
+      "id": "minecraft:polished_basalt",
+      "ru": "Полированный базальт"
+    },
+    {
+      "id": "minecraft:polished_blackstone",
+      "ru": "Полированный блэкстоун"
+    },
+    {
+      "id": "minecraft:polished_blackstone_brick_slab",
+      "ru": "Полированная кирпичная плита blackstone"
+    },
+    {
+      "id": "minecraft:polished_blackstone_brick_stairs",
+      "ru": "Полированная лестница blackstone brick"
+    },
+    {
+      "id": "minecraft:polished_blackstone_brick_wall",
+      "ru": "Полированная кирпичная стена черного камня"
+    },
+    {
+      "id": "minecraft:polished_blackstone_bricks",
+      "ru": "Полированные кирпичи черного камня"
+    },
+    {
+      "id": "minecraft:polished_blackstone_button",
+      "ru": "Полированная кнопка blackstone"
+    },
+    {
+      "id": "minecraft:polished_blackstone_pressure_plate",
+      "ru": "Полированная плита давления в черном камне"
+    },
+    {
+      "id": "minecraft:polished_blackstone_slab",
+      "ru": "Полированная плита blackstone"
+    },
+    {
+      "id": "minecraft:polished_blackstone_stairs",
+      "ru": "Полированная лестница блэкстоуна"
+    },
+    {
+      "id": "minecraft:polished_blackstone_wall",
+      "ru": "Полированная стена блэкстоуна"
+    },
+    {
+      "id": "minecraft:polished_deepslate",
+      "ru": "Полированный deepslate"
+    },
+    {
+      "id": "minecraft:polished_deepslate_slab",
+      "ru": "Полированная глубокая плита"
+    },
+    {
+      "id": "minecraft:polished_deepslate_stairs",
+      "ru": "Полированная лестница с глубоким скольжением"
+    },
+    {
+      "id": "minecraft:polished_deepslate_wall",
+      "ru": "Полированная глубокая стена"
+    },
+    {
+      "id": "minecraft:polished_diorite",
+      "ru": "Полированный диорит"
+    },
+    {
+      "id": "minecraft:polished_diorite_slab",
+      "ru": "Полированная диоритная плита"
+    },
+    {
+      "id": "minecraft:polished_diorite_stairs",
+      "ru": "Полированная лестница диорита"
+    },
+    {
+      "id": "minecraft:polished_granite",
+      "ru": "Полированный гранит"
+    },
+    {
+      "id": "minecraft:polished_granite_slab",
+      "ru": "Полированная гранитная плита"
+    },
+    {
+      "id": "minecraft:polished_granite_stairs",
+      "ru": "Полированная гранитная лестница"
+    },
+    {
+      "id": "minecraft:popped_chorus_fruit",
+      "ru": "Выскочил фрукты хора"
+    },
+    {
+      "id": "minecraft:poppy",
+      "ru": "Мак"
+    },
+    {
+      "id": "minecraft:porkchop",
+      "ru": "Свинк"
+    },
+    {
+      "id": "minecraft:potato",
+      "ru": "Картофель"
+    },
+    {
+      "id": "minecraft:potion",
+      "ru": "Зелье"
+    },
+    {
+      "id": "minecraft:powder_snow_bucket",
+      "ru": "Порошковое снежное ведро"
+    },
+    {
+      "id": "minecraft:powered_rail",
+      "ru": "Рулевая железная дорога"
+    },
+    {
+      "id": "minecraft:prismarine",
+      "ru": "Призмарин"
+    },
+    {
+      "id": "minecraft:prismarine_brick_slab",
+      "ru": "Призмариновая кирпичная плита"
+    },
+    {
+      "id": "minecraft:prismarine_brick_stairs",
+      "ru": "Призмариновая кирпичная лестница"
+    },
+    {
+      "id": "minecraft:prismarine_bricks",
+      "ru": "Призмариновые кирпичи"
+    },
+    {
+      "id": "minecraft:prismarine_crystals",
+      "ru": "Призмариновые кристаллы"
+    },
+    {
+      "id": "minecraft:prismarine_shard",
+      "ru": "Призмарин шард"
+    },
+    {
+      "id": "minecraft:prismarine_slab",
+      "ru": "Призмариновая плита"
+    },
+    {
+      "id": "minecraft:prismarine_stairs",
+      "ru": "Призмариновая лестница"
+    },
+    {
+      "id": "minecraft:prismarine_wall",
+      "ru": "Призмариновая стена"
+    },
+    {
+      "id": "minecraft:prize_pottery_sherd",
+      "ru": "Призовой керамика шерд"
+    },
+    {
+      "id": "minecraft:pufferfish",
+      "ru": "Pufferfish"
+    },
+    {
+      "id": "minecraft:pufferfish_bucket",
+      "ru": "Bufferfish bucket"
+    },
+    {
+      "id": "minecraft:pufferfish_spawn_egg",
+      "ru": "Панкер рыба, нерестованная яйцо"
+    },
+    {
+      "id": "minecraft:pumpkin",
+      "ru": "Тыква"
+    },
+    {
+      "id": "minecraft:pumpkin_pie",
+      "ru": "Тыквенный пирог"
+    },
+    {
+      "id": "minecraft:pumpkin_seeds",
+      "ru": "Семена тыквы"
+    },
+    {
+      "id": "minecraft:purple_banner",
+      "ru": "Фиолетовый баннер"
+    },
+    {
+      "id": "minecraft:purple_bed",
+      "ru": "Фиолетовая кровать"
+    },
+    {
+      "id": "minecraft:purple_candle",
+      "ru": "Фиолетовая свеча"
+    },
+    {
+      "id": "minecraft:purple_carpet",
+      "ru": "Фиолетовый ковер"
+    },
+    {
+      "id": "minecraft:purple_concrete",
+      "ru": "Фиолетовый бетон"
+    },
+    {
+      "id": "minecraft:purple_concrete_powder",
+      "ru": "Фиолетовый бетонный порошок"
+    },
+    {
+      "id": "minecraft:purple_dye",
+      "ru": "Фиолетовый краситель"
+    },
+    {
+      "id": "minecraft:purple_glazed_terracotta",
+      "ru": "Фиолетовая глазурованная терракота"
+    },
+    {
+      "id": "minecraft:purple_shulker_box",
+      "ru": "Purple shulker box"
+    },
+    {
+      "id": "minecraft:purple_stained_glass",
+      "ru": "Фиолетовое витраж"
+    },
+    {
+      "id": "minecraft:purple_stained_glass_pane",
+      "ru": "Фиолетовая витража"
+    },
+    {
+      "id": "minecraft:purple_terracotta",
+      "ru": "Пурпурная терракота"
+    },
+    {
+      "id": "minecraft:purple_wool",
+      "ru": "Фиолетовая шерсть"
+    },
+    {
+      "id": "minecraft:purpur_block",
+      "ru": "Блок пурпур"
+    },
+    {
+      "id": "minecraft:purpur_pillar",
+      "ru": "Пурпур столп"
+    },
+    {
+      "id": "minecraft:purpur_slab",
+      "ru": "Пурпурская плита"
+    },
+    {
+      "id": "minecraft:purpur_stairs",
+      "ru": "Пурпурская лестница"
+    },
+    {
+      "id": "minecraft:quartz",
+      "ru": "Кварц"
+    },
+    {
+      "id": "minecraft:quartz_block",
+      "ru": "Кварц блок"
+    },
+    {
+      "id": "minecraft:quartz_bricks",
+      "ru": "Кварцевые кирпичи"
+    },
+    {
+      "id": "minecraft:quartz_pillar",
+      "ru": "Кварцевый столб"
+    },
+    {
+      "id": "minecraft:quartz_slab",
+      "ru": "Кварцевая плита"
+    },
+    {
+      "id": "minecraft:quartz_stairs",
+      "ru": "Кварцевая лестница"
+    },
+    {
+      "id": "minecraft:rabbit",
+      "ru": "Кролик"
+    },
+    {
+      "id": "minecraft:rabbit_foot",
+      "ru": "Кролик нога"
+    },
+    {
+      "id": "minecraft:rabbit_hide",
+      "ru": "Кроличья шкура"
+    },
+    {
+      "id": "minecraft:rabbit_spawn_egg",
+      "ru": "Яйцо кролика"
+    },
+    {
+      "id": "minecraft:rabbit_stew",
+      "ru": "Кролик тушеное мясо"
+    },
+    {
+      "id": "minecraft:rail",
+      "ru": "Железнодорожный"
+    },
+    {
+      "id": "minecraft:raiser_armor_trim_smithing_template",
+      "ru": "Raiser armor trim trim smithing template"
+    },
+    {
+      "id": "minecraft:ravager_spawn_egg",
+      "ru": "Равьяжер нерестится яйцо"
+    },
+    {
+      "id": "minecraft:raw_copper",
+      "ru": "Сырая медь"
+    },
+    {
+      "id": "minecraft:raw_copper_block",
+      "ru": "Необработанный медный блок"
+    },
+    {
+      "id": "minecraft:raw_gold",
+      "ru": "Сырое золото"
+    },
+    {
+      "id": "minecraft:raw_gold_block",
+      "ru": "Сырой золотой блок"
+    },
+    {
+      "id": "minecraft:raw_iron",
+      "ru": "Сырой железо"
+    },
+    {
+      "id": "minecraft:raw_iron_block",
+      "ru": "Сырой железный блок"
+    },
+    {
+      "id": "minecraft:recovery_compass",
+      "ru": "Компас восстановления"
+    },
+    {
+      "id": "minecraft:red_banner",
+      "ru": "Красный баннер"
+    },
+    {
+      "id": "minecraft:red_bed",
+      "ru": "Красная кровать"
+    },
+    {
+      "id": "minecraft:red_candle",
+      "ru": "Красная свеча"
+    },
+    {
+      "id": "minecraft:red_carpet",
+      "ru": "Красная ковровая дорожка"
+    },
+    {
+      "id": "minecraft:red_concrete",
+      "ru": "Красный бетон"
+    },
+    {
+      "id": "minecraft:red_concrete_powder",
+      "ru": "Красный бетонный порошок"
+    },
+    {
+      "id": "minecraft:red_dye",
+      "ru": "Красный краситель"
+    },
+    {
+      "id": "minecraft:red_glazed_terracotta",
+      "ru": "Красная глазированная терракота"
+    },
+    {
+      "id": "minecraft:red_mushroom",
+      "ru": "Красный гриб"
+    },
+    {
+      "id": "minecraft:red_mushroom_block",
+      "ru": "Красный гриб -квартал"
+    },
+    {
+      "id": "minecraft:red_nether_brick_slab",
+      "ru": "Кирпичная плита красной нижней части"
+    },
+    {
+      "id": "minecraft:red_nether_brick_stairs",
+      "ru": "Красная кирпичная лестница"
+    },
+    {
+      "id": "minecraft:red_nether_brick_wall",
+      "ru": "Кирпичная кирпичная стена"
+    },
+    {
+      "id": "minecraft:red_nether_bricks",
+      "ru": "Красные кирпичи"
+    },
+    {
+      "id": "minecraft:red_sand",
+      "ru": "Красный песок"
+    },
+    {
+      "id": "minecraft:red_sandstone",
+      "ru": "Красный песчаник"
+    },
+    {
+      "id": "minecraft:red_sandstone_slab",
+      "ru": "Плита из красного песчаника"
+    },
+    {
+      "id": "minecraft:red_sandstone_stairs",
+      "ru": "Красная лестница из песчаника"
+    },
+    {
+      "id": "minecraft:red_sandstone_wall",
+      "ru": "Стена красного песчаника"
+    },
+    {
+      "id": "minecraft:red_shulker_box",
+      "ru": "Red shulker box"
+    },
+    {
+      "id": "minecraft:red_stained_glass",
+      "ru": "Красное витраж"
+    },
+    {
+      "id": "minecraft:red_stained_glass_pane",
+      "ru": "Красный вилярный стеклянный панель"
+    },
+    {
+      "id": "minecraft:red_terracotta",
+      "ru": "Красная терракота"
+    },
+    {
+      "id": "minecraft:red_tulip",
+      "ru": "Красный тюльпан"
+    },
+    {
+      "id": "minecraft:red_wool",
+      "ru": "Красная шерсть"
+    },
+    {
+      "id": "minecraft:redstone",
+      "ru": "Редстоун"
+    },
+    {
+      "id": "minecraft:redstone_block",
+      "ru": "Блок redstone"
+    },
+    {
+      "id": "minecraft:redstone_lamp",
+      "ru": "Лампа redstone"
+    },
+    {
+      "id": "minecraft:redstone_ore",
+      "ru": "Редстоун руда"
+    },
+    {
+      "id": "minecraft:redstone_torch",
+      "ru": "Факел redstone"
+    },
+    {
+      "id": "minecraft:repeater",
+      "ru": "Ретранслятор"
+    },
+    {
+      "id": "minecraft:repeating_command_block",
+      "ru": "Повторяющий командный блок"
+    },
+    {
+      "id": "minecraft:respawn_anchor",
+      "ru": "Респонент якорь"
+    },
+    {
+      "id": "minecraft:rib_armor_trim_smithing_template",
+      "ru": "Шаблон смазания ребра брони"
+    },
+    {
+      "id": "minecraft:rooted_dirt",
+      "ru": "Укоренившаяся грязь"
+    },
+    {
+      "id": "minecraft:rose_bush",
+      "ru": "Розовый куст"
+    },
+    {
+      "id": "minecraft:rotten_flesh",
+      "ru": "Гнилая плоть"
+    },
+    {
+      "id": "minecraft:saddle",
+      "ru": "Седло"
+    },
+    {
+      "id": "minecraft:salmon",
+      "ru": "Лосось"
+    },
+    {
+      "id": "minecraft:salmon_bucket",
+      "ru": "Лосось ведро"
+    },
+    {
+      "id": "minecraft:salmon_spawn_egg",
+      "ru": "Лосось нерестовое яйцо"
+    },
+    {
+      "id": "minecraft:sand",
+      "ru": "Песок"
+    },
+    {
+      "id": "minecraft:sandstone",
+      "ru": "Песчаник"
+    },
+    {
+      "id": "minecraft:sandstone_slab",
+      "ru": "Плита из песчаника"
+    },
+    {
+      "id": "minecraft:sandstone_stairs",
+      "ru": "Песчаная лестница"
+    },
+    {
+      "id": "minecraft:sandstone_wall",
+      "ru": "Стена песчаника"
+    },
+    {
+      "id": "minecraft:scaffolding",
+      "ru": "Леса"
+    },
+    {
+      "id": "minecraft:sculk",
+      "ru": "Скульп"
+    },
+    {
+      "id": "minecraft:sculk_catalyst",
+      "ru": "Скультский катализатор"
+    },
+    {
+      "id": "minecraft:sculk_vein",
+      "ru": "Скульпная вена"
+    },
+    {
+      "id": "minecraft:sculk_sensor",
+      "ru": "Датчик скульп"
+    },
+    {
+      "id": "minecraft:sculk_shrieker",
+      "ru": "Скулк визен"
+    },
+    {
+      "id": "minecraft:scute",
+      "ru": "Щиток"
+    },
+    {
+      "id": "minecraft:sea_lantern",
+      "ru": "Морский фонарь"
+    },
+    {
+      "id": "minecraft:sea_pickle",
+      "ru": "Морской рассол"
+    },
+    {
+      "id": "minecraft:seagrass",
+      "ru": "Морская трава"
+    },
+    {
+      "id": "minecraft:sentry_armor_trim_smithing_template",
+      "ru": "Sentry armor trim smithing шаблон"
+    },
+    {
+      "id": "minecraft:shaper_armor_trim_smithing_template",
+      "ru": "Шаблон shaper armor triming smithing"
+    },
+    {
+      "id": "minecraft:shears",
+      "ru": "Ножницы"
+    },
+    {
+      "id": "minecraft:sheep_spawn_egg",
+      "ru": "Яйцо -овец"
+    },
+    {
+      "id": "minecraft:shield",
+      "ru": "Щит"
+    },
+    {
+      "id": "minecraft:shroomlight",
+      "ru": "Shroomlight"
+    },
+    {
+      "id": "minecraft:sheaf_pottery_sherd",
+      "ru": "Шерд шерд"
+    },
+    {
+      "id": "minecraft:shelter_pottery_sherd",
+      "ru": "Укрытие керамика шерд"
+    },
+    {
+      "id": "minecraft:shulker_box",
+      "ru": "Шулькер"
+    },
+    {
+      "id": "minecraft:shulker_shell",
+      "ru": "Шулькерс -оболочка"
+    },
+    {
+      "id": "minecraft:shulker_spawn_egg",
+      "ru": "Шулькер нерестовано яйцо"
+    },
+    {
+      "id": "minecraft:silence_armor_trim_smithing_template",
+      "ru": "Тишина для брони"
+    },
+    {
+      "id": "minecraft:silverfish_spawn_egg",
+      "ru": "Серебряное яйцо"
+    },
+    {
+      "id": "minecraft:skeleton_horse_spawn_egg",
+      "ru": "Яйцо скелета нерестованное яйцо"
+    },
+    {
+      "id": "minecraft:skeleton_skull",
+      "ru": "Скелетный череп"
+    },
+    {
+      "id": "minecraft:skeleton_spawn_egg",
+      "ru": "Скелет нерестовано яйцо"
+    },
+    {
+      "id": "minecraft:skull_banner_pattern",
+      "ru": "Узор баннера черепа"
+    },
+    {
+      "id": "minecraft:skull_pottery_sherd",
+      "ru": "Череп керамика шерд"
+    },
+    {
+      "id": "minecraft:slime_ball",
+      "ru": "Слизиный мяч"
+    },
+    {
+      "id": "minecraft:slime_block",
+      "ru": "Слизистый блок"
+    },
+    {
+      "id": "minecraft:slime_spawn_egg",
+      "ru": "Слизь порочено яйцом"
+    },
+    {
+      "id": "minecraft:small_amethyst_bud",
+      "ru": "Маленький аметист"
+    },
+    {
+      "id": "minecraft:small_dripleaf",
+      "ru": "Маленькая капельница"
+    },
+    {
+      "id": "minecraft:smithing_table",
+      "ru": "Стол смирания"
+    },
+    {
+      "id": "minecraft:smoker",
+      "ru": "Курильщик"
+    },
+    {
+      "id": "minecraft:smooth_basalt",
+      "ru": "Гладкий базальт"
+    },
+    {
+      "id": "minecraft:smooth_quartz",
+      "ru": "Гладкий кварц"
+    },
+    {
+      "id": "minecraft:smooth_quartz_slab",
+      "ru": "Гладкая кварцевая плита"
+    },
+    {
+      "id": "minecraft:smooth_quartz_stairs",
+      "ru": "Гладкая кварцевая лестница"
+    },
+    {
+      "id": "minecraft:smooth_red_sandstone",
+      "ru": "Гладкий красный песчаник"
+    },
+    {
+      "id": "minecraft:smooth_red_sandstone_slab",
+      "ru": "Гладкая красная плита из песчаника"
+    },
+    {
+      "id": "minecraft:smooth_red_sandstone_stairs",
+      "ru": "Гладкая лестница из красного песчаника"
+    },
+    {
+      "id": "minecraft:smooth_sandstone",
+      "ru": "Гладкий песчаник"
+    },
+    {
+      "id": "minecraft:smooth_sandstone_slab",
+      "ru": "Гладкая плита из песчаника"
+    },
+    {
+      "id": "minecraft:smooth_sandstone_stairs",
+      "ru": "Гладкая лестница из песчаника"
+    },
+    {
+      "id": "minecraft:smooth_stone",
+      "ru": "Гладкий камень"
+    },
+    {
+      "id": "minecraft:smooth_stone_slab",
+      "ru": "Гладкая каменная плита"
+    },
+    {
+      "id": "minecraft:sniffer_egg",
+      "ru": "Яйцо с поддосом"
+    },
+    {
+      "id": "minecraft:sniffer_spawn_egg",
+      "ru": "Sniffer spawn egg"
+    },
+    {
+      "id": "minecraft:snort_pottery_sherd",
+      "ru": "Спрей керамика шерд"
+    },
+    {
+      "id": "minecraft:snout_armor_trim_smithing_template",
+      "ru": "Шаблон snout armor triming smithing"
+    },
+    {
+      "id": "minecraft:snow",
+      "ru": "Снег"
+    },
+    {
+      "id": "minecraft:snow_block",
+      "ru": "Снежный блок"
+    },
+    {
+      "id": "minecraft:snowball",
+      "ru": "Снежный ком"
+    },
+    {
+      "id": "minecraft:soul_campfire",
+      "ru": "Душевный кост"
+    },
+    {
+      "id": "minecraft:soul_lantern",
+      "ru": "Фонарь души"
+    },
+    {
+      "id": "minecraft:soul_sand",
+      "ru": "Душевный песок"
+    },
+    {
+      "id": "minecraft:soul_soil",
+      "ru": "Душевная почва"
+    },
+    {
+      "id": "minecraft:soul_torch",
+      "ru": "Душевный факел"
+    },
+    {
+      "id": "minecraft:spawner",
+      "ru": "Споунер"
+    },
+    {
+      "id": "minecraft:spectral_arrow",
+      "ru": "Спектральная стрелка"
+    },
+    {
+      "id": "minecraft:spider_eye",
+      "ru": "Глаз паука"
+    },
+    {
+      "id": "minecraft:spider_spawn_egg",
+      "ru": "Паук нерестят яйцо"
+    },
+    {
+      "id": "minecraft:spire_armor_trim_smithing_template",
+      "ru": "Шаблон spire armor triming smithing"
+    },
+    {
+      "id": "minecraft:splash_potion",
+      "ru": "Зелье брызги"
+    },
+    {
+      "id": "minecraft:sponge",
+      "ru": "Губка"
+    },
+    {
+      "id": "minecraft:spore_blossom",
+      "ru": "Спора расцвет"
+    },
+    {
+      "id": "minecraft:spruce_boat",
+      "ru": "Еловая лодка"
+    },
+    {
+      "id": "minecraft:spruce_button",
+      "ru": "Еловая кнопка"
+    },
+    {
+      "id": "minecraft:spruce_chest_boat",
+      "ru": "Ели грудная лодка"
+    },
+    {
+      "id": "minecraft:spruce_door",
+      "ru": "Ели дверь"
+    },
+    {
+      "id": "minecraft:spruce_fence",
+      "ru": "Еловый забор"
+    },
+    {
+      "id": "minecraft:spruce_fence_gate",
+      "ru": "Ворота на ель"
+    },
+    {
+      "id": "minecraft:spruce_hanging_sign",
+      "ru": "Странная свисая"
+    },
+    {
+      "id": "minecraft:spruce_leaves",
+      "ru": "Еловые листья"
+    },
+    {
+      "id": "minecraft:spruce_log",
+      "ru": "Еловый журнал"
+    },
+    {
+      "id": "minecraft:spruce_planks",
+      "ru": "Еловые доски"
+    },
+    {
+      "id": "minecraft:spruce_pressure_plate",
+      "ru": "Еловый давление"
+    },
+    {
+      "id": "minecraft:spruce_sapling",
+      "ru": "Еловый саженец"
+    },
+    {
+      "id": "minecraft:spruce_sign",
+      "ru": "Еловый знак"
+    },
+    {
+      "id": "minecraft:spruce_slab",
+      "ru": "Еловая плита"
+    },
+    {
+      "id": "minecraft:spruce_stairs",
+      "ru": "Еловые лестницы"
+    },
+    {
+      "id": "minecraft:spruce_trapdoor",
+      "ru": "Еловый люк"
+    },
+    {
+      "id": "minecraft:spruce_wood",
+      "ru": "Еловый дерево"
+    },
+    {
+      "id": "minecraft:spyglass",
+      "ru": "Шпион"
+    },
+    {
+      "id": "minecraft:squid_spawn_egg",
+      "ru": "Кальмар нерестится яйцо"
+    },
+    {
+      "id": "minecraft:stick",
+      "ru": "Палка"
+    },
+    {
+      "id": "minecraft:sticky_piston",
+      "ru": "Липкий поршень"
+    },
+    {
+      "id": "minecraft:stone",
+      "ru": "Камень"
+    },
+    {
+      "id": "minecraft:stone_axe",
+      "ru": "Каменный топор"
+    },
+    {
+      "id": "minecraft:stone_brick_slab",
+      "ru": "Каменная кирпичная плита"
+    },
+    {
+      "id": "minecraft:stone_brick_stairs",
+      "ru": "Каменная кирпичная лестница"
+    },
+    {
+      "id": "minecraft:stone_brick_wall",
+      "ru": "Каменная кирпичная стена"
+    },
+    {
+      "id": "minecraft:stone_bricks",
+      "ru": "Каменные кирпичи"
+    },
+    {
+      "id": "minecraft:stone_button",
+      "ru": "Каменная кнопка"
+    },
+    {
+      "id": "minecraft:stone_hoe",
+      "ru": "Каменная мотыга"
+    },
+    {
+      "id": "minecraft:stone_pickaxe",
+      "ru": "Каменный выбор"
+    },
+    {
+      "id": "minecraft:stone_pressure_plate",
+      "ru": "Каменная тарелка давления"
+    },
+    {
+      "id": "minecraft:stone_shovel",
+      "ru": "Каменная лопата"
+    },
+    {
+      "id": "minecraft:stone_slab",
+      "ru": "Каменная плита"
+    },
+    {
+      "id": "minecraft:stone_stairs",
+      "ru": "Каменная лестница"
+    },
+    {
+      "id": "minecraft:stone_sword",
+      "ru": "Каменный меч"
+    },
+    {
+      "id": "minecraft:stonecutter",
+      "ru": "Стонекаттер"
+    },
+    {
+      "id": "minecraft:stray_spawn_egg",
+      "ru": "Бездомное нерестующее яйцо"
+    },
+    {
+      "id": "minecraft:strider_spawn_egg",
+      "ru": "Страйдер нерестован яйцо"
+    },
+    {
+      "id": "minecraft:string",
+      "ru": "Нить"
+    },
+    {
+      "id": "minecraft:stripped_acacia_log",
+      "ru": "Разрезанный бревен акации"
+    },
+    {
+      "id": "minecraft:stripped_acacia_wood",
+      "ru": "Разделенная акация дерева"
+    },
+    {
+      "id": "minecraft:stripped_bamboo_block",
+      "ru": "Разрезанный бамбуковый блок"
+    },
+    {
+      "id": "minecraft:stripped_birch_log",
+      "ru": "Сниженная березовая бревна"
+    },
+    {
+      "id": "minecraft:stripped_birch_wood",
+      "ru": "Разрезанная березовая дерево"
+    },
+    {
+      "id": "minecraft:stripped_cherry_log",
+      "ru": "Сниженная вишневая бревна"
+    },
+    {
+      "id": "minecraft:stripped_cherry_wood",
+      "ru": "Разрезанный вишневый дерево"
+    },
+    {
+      "id": "minecraft:stripped_crimson_hyphae",
+      "ru": "Разделенные малиновые гифы"
+    },
+    {
+      "id": "minecraft:stripped_crimson_stem",
+      "ru": "Разрезанный малиновый стебель"
+    },
+    {
+      "id": "minecraft:stripped_dark_oak_log",
+      "ru": "Разрезанный журнал темного дуба"
+    },
+    {
+      "id": "minecraft:stripped_dark_oak_wood",
+      "ru": "Разрезанный темный дубовый дерево"
+    },
+    {
+      "id": "minecraft:stripped_jungle_log",
+      "ru": "Разбитый бревно джунглей"
+    },
+    {
+      "id": "minecraft:stripped_jungle_wood",
+      "ru": "Разрезанные джунгли дерева"
+    },
+    {
+      "id": "minecraft:stripped_mangrove_log",
+      "ru": "Разрезанный мангровой журнал"
+    },
+    {
+      "id": "minecraft:stripped_mangrove_wood",
+      "ru": "Разделенные мангровые дерева"
+    },
+    {
+      "id": "minecraft:stripped_oak_log",
+      "ru": "Раздельный дубовый журнал"
+    },
+    {
+      "id": "minecraft:stripped_oak_wood",
+      "ru": "Сниженное дубовое дерево"
+    },
+    {
+      "id": "minecraft:stripped_spruce_log",
+      "ru": "Снизил бревен ели"
+    },
+    {
+      "id": "minecraft:stripped_spruce_wood",
+      "ru": "Разделенная ель дерево"
+    },
+    {
+      "id": "minecraft:stripped_warped_hyphae",
+      "ru": "Разделенные деформированные гифы"
+    },
+    {
+      "id": "minecraft:stripped_warped_stem",
+      "ru": "Разрезанный искаженный стебель"
+    },
+    {
+      "id": "minecraft:structure_block",
+      "ru": "Структурный блок"
+    },
+    {
+      "id": "minecraft:structure_void",
+      "ru": "Структура пустота"
+    },
+    {
+      "id": "minecraft:sugar",
+      "ru": "Сахар"
+    },
+    {
+      "id": "minecraft:sugar_cane",
+      "ru": "Сахарный тростник"
+    },
+    {
+      "id": "minecraft:sunflower",
+      "ru": "Подсолнух"
+    },
+    {
+      "id": "minecraft:suspicious_gravel",
+      "ru": "Подозрительный гравий"
+    },
+    {
+      "id": "minecraft:suspicious_sand",
+      "ru": "Подозрительный песок"
+    },
+    {
+      "id": "minecraft:suspicious_stew",
+      "ru": "Подозрительное рагу"
+    },
+    {
+      "id": "minecraft:sweet_berries",
+      "ru": "Сладкие ягоды"
+    },
+    {
+      "id": "minecraft:tadpole_bucket",
+      "ru": "Головаточное ведро"
+    },
+    {
+      "id": "minecraft:tall_grass",
+      "ru": "Высокая трава"
+    },
+    {
+      "id": "minecraft:target",
+      "ru": "Цель"
+    },
+    {
+      "id": "minecraft:terracotta",
+      "ru": "Терракота"
+    },
+    {
+      "id": "minecraft:tide_armor_trim_smithing_template",
+      "ru": "Tide armor trim triming шаблон смазания"
+    },
+    {
+      "id": "minecraft:tinted_glass",
+      "ru": "Тонированное стекло"
+    },
+    {
+      "id": "minecraft:tipped_arrow",
+      "ru": "Стрелка"
+    },
+    {
+      "id": "minecraft:tnt",
+      "ru": "Тн"
+    },
+    {
+      "id": "minecraft:tnt_minecart",
+      "ru": "Tnt minecart"
+    },
+    {
+      "id": "minecraft:torch",
+      "ru": "Факел"
+    },
+    {
+      "id": "minecraft:torchflower",
+      "ru": "Горелка"
+    },
+    {
+      "id": "minecraft:torchflower_seeds",
+      "ru": "Семена горелка"
+    },
+    {
+      "id": "minecraft:totem_of_undying",
+      "ru": "Тотем бессмертного"
+    },
+    {
+      "id": "minecraft:trader_llama_spawn_egg",
+      "ru": "Торговец ламой нерестовано яйцо"
+    },
+    {
+      "id": "minecraft:trapped_chest",
+      "ru": "В ловушке грудь"
+    },
+    {
+      "id": "minecraft:trident",
+      "ru": "Трезубец"
+    },
+    {
+      "id": "minecraft:tripwire_hook",
+      "ru": "Трип -крюк"
+    },
+    {
+      "id": "minecraft:tropical_fish",
+      "ru": "Тропическая рыба"
+    },
+    {
+      "id": "minecraft:tropical_fish_bucket",
+      "ru": "Тропическая рыба ведро"
+    },
+    {
+      "id": "minecraft:tropical_fish_spawn_egg",
+      "ru": "Яйцо тропической рыбы."
+    },
+    {
+      "id": "minecraft:tube_coral",
+      "ru": "Трубка коралл"
+    },
+    {
+      "id": "minecraft:tube_coral_block",
+      "ru": "Трубка коралловый блок"
+    },
+    {
+      "id": "minecraft:tube_coral_fan",
+      "ru": "Tube coral fean"
+    },
+    {
+      "id": "minecraft:tuff",
+      "ru": "Туф"
+    },
+    {
+      "id": "minecraft:turtle_egg",
+      "ru": "Черепаха яйцо"
+    },
+    {
+      "id": "minecraft:turtle_helmet",
+      "ru": "Черепаха шлем"
+    },
+    {
+      "id": "minecraft:turtle_spawn_egg",
+      "ru": "Черепаха нерестовано яйцо"
+    },
+    {
+      "id": "minecraft:twisting_vines",
+      "ru": "Скручивающиеся лозы"
+    },
+    {
+      "id": "minecraft:verdant_froglight",
+      "ru": "Зеленовый свет"
+    },
+    {
+      "id": "minecraft:vex_armor_trim_smithing_template",
+      "ru": "Vex ramor trim trim smithing template"
+    },
+    {
+      "id": "minecraft:vex_spawn_egg",
+      "ru": "Vex spawn egg"
+    },
+    {
+      "id": "minecraft:villager_spawn_egg",
+      "ru": "Деревенский житель породится яйцо"
+    },
+    {
+      "id": "minecraft:vindicator_spawn_egg",
+      "ru": "Vindicator spawn egg"
+    },
+    {
+      "id": "minecraft:vine",
+      "ru": "Виноградный"
+    },
+    {
+      "id": "minecraft:wandering_trader_spawn_egg",
+      "ru": "Блуждающее трейдер нерестованное яйцо"
+    },
+    {
+      "id": "minecraft:ward_armor_trim_smithing_template",
+      "ru": "Ward armor trim trim smithing template"
+    },
+    {
+      "id": "minecraft:warped_button",
+      "ru": "Деформированная кнопка"
+    },
+    {
+      "id": "minecraft:warped_door",
+      "ru": "Деформированная дверь"
+    },
+    {
+      "id": "minecraft:warped_fence",
+      "ru": "Деформированный забор"
+    },
+    {
+      "id": "minecraft:warped_fence_gate",
+      "ru": "Деформированные ворота забора"
+    },
+    {
+      "id": "minecraft:warped_fungus",
+      "ru": "Деформированный гриб"
+    },
+    {
+      "id": "minecraft:warped_fungus_on_a_stick",
+      "ru": "Деформированный грибок на палке"
+    },
+    {
+      "id": "minecraft:warped_hanging_sign",
+      "ru": "Искаженный висящий знак"
+    },
+    {
+      "id": "minecraft:warped_hyphae",
+      "ru": "Деформированные гифы"
+    },
+    {
+      "id": "minecraft:warped_nylium",
+      "ru": "Деформированный нилиум"
+    },
+    {
+      "id": "minecraft:warped_planks",
+      "ru": "Искаженные доски"
+    },
+    {
+      "id": "minecraft:warped_pressure_plate",
+      "ru": "Декоративная тарелка давления"
+    },
+    {
+      "id": "minecraft:warped_roots",
+      "ru": "Искаженные корни"
+    },
+    {
+      "id": "minecraft:warped_sign",
+      "ru": "Искаженный знак"
+    },
+    {
+      "id": "minecraft:warped_slab",
+      "ru": "Деформированная плита"
+    },
+    {
+      "id": "minecraft:warped_stairs",
+      "ru": "Деформированная лестница"
+    },
+    {
+      "id": "minecraft:warped_stem",
+      "ru": "Деформированный стебель"
+    },
+    {
+      "id": "minecraft:warped_trapdoor",
+      "ru": "Искаженная ловушка"
+    },
+    {
+      "id": "minecraft:warped_wart_block",
+      "ru": "Искаженная бородавка блока"
+    },
+    {
+      "id": "minecraft:water_bucket",
+      "ru": "Ведро с водой"
+    },
+    {
+      "id": "minecraft:waxed_copper_block",
+      "ru": "Восковой медный блок"
+    },
+    {
+      "id": "minecraft:waxed_cut_copper",
+      "ru": "Восковая медная медь"
+    },
+    {
+      "id": "minecraft:waxed_cut_copper_slab",
+      "ru": "Восковая медная плита"
+    },
+    {
+      "id": "minecraft:waxed_cut_copper_stairs",
+      "ru": "Восковая медная лестница"
+    },
+    {
+      "id": "minecraft:waxed_exposed_copper",
+      "ru": "Вощеменный медный медь"
+    },
+    {
+      "id": "minecraft:waxed_exposed_cut_copper",
+      "ru": "Восковая выявленная медная медь"
+    },
+    {
+      "id": "minecraft:waxed_exposed_cut_copper_slab",
+      "ru": "Восковая открытая медная плита"
+    },
+    {
+      "id": "minecraft:waxed_exposed_cut_copper_stairs",
+      "ru": "Восковая открытая медная лестница"
+    },
+    {
+      "id": "minecraft:waxed_oxidized_copper",
+      "ru": "Восковая окисленная медь"
+    },
+    {
+      "id": "minecraft:waxed_oxidized_cut_copper",
+      "ru": "Восковая окисленная медная медь"
+    },
+    {
+      "id": "minecraft:waxed_oxidized_cut_copper_slab",
+      "ru": "Восковая окисленная медная плита"
+    },
+    {
+      "id": "minecraft:waxed_oxidized_cut_copper_stairs",
+      "ru": "Восковая окисленная медная лестница"
+    },
+    {
+      "id": "minecraft:waxed_weathered_copper",
+      "ru": "Восковая выветрившаяся медь"
+    },
+    {
+      "id": "minecraft:waxed_weathered_cut_copper",
+      "ru": "Восковая выветрившаяся медная медь"
+    },
+    {
+      "id": "minecraft:waxed_weathered_cut_copper_slab",
+      "ru": "Восковая выветрившаяся медная плита"
+    },
+    {
+      "id": "minecraft:waxed_weathered_cut_copper_stairs",
+      "ru": "Восковая выветрившаяся медная лестница"
+    },
+    {
+      "id": "minecraft:wayfinder_armor_trim_smithing_template",
+      "ru": "Шаблон смазочной подставки доспехи."
+    },
+    {
+      "id": "minecraft:weathered_copper",
+      "ru": "Выветрившаяся медь"
+    },
+    {
+      "id": "minecraft:weathered_cut_copper",
+      "ru": "Выветрившаяся нарезанная медь"
+    },
+    {
+      "id": "minecraft:weathered_cut_copper_slab",
+      "ru": "Выветрившаяся медная плита"
+    },
+    {
+      "id": "minecraft:weathered_cut_copper_stairs",
+      "ru": "Выветрившаяся нарезанная медная лестница"
+    },
+    {
+      "id": "minecraft:weeping_vines",
+      "ru": "Плачущие лозы"
+    },
+    {
+      "id": "minecraft:wet_sponge",
+      "ru": "Влажная губка"
+    },
+    {
+      "id": "minecraft:wheat",
+      "ru": "Пшеница"
+    },
+    {
+      "id": "minecraft:wheat_seeds",
+      "ru": "Семена пшеницы"
+    },
+    {
+      "id": "minecraft:white_banner",
+      "ru": "Белый баннер"
+    },
+    {
+      "id": "minecraft:white_bed",
+      "ru": "Белая кровать"
+    },
+    {
+      "id": "minecraft:white_candle",
+      "ru": "Белая свеча"
+    },
+    {
+      "id": "minecraft:white_carpet",
+      "ru": "Белый ковер"
+    },
+    {
+      "id": "minecraft:white_concrete",
+      "ru": "Белый бетон"
+    },
+    {
+      "id": "minecraft:white_concrete_powder",
+      "ru": "Белый бетонный порошок"
+    },
+    {
+      "id": "minecraft:white_dye",
+      "ru": "Белый краситель"
+    },
+    {
+      "id": "minecraft:white_glazed_terracotta",
+      "ru": "Белая глазурованная терракота"
+    },
+    {
+      "id": "minecraft:white_shulker_box",
+      "ru": "Белая коробка шулькера"
+    },
+    {
+      "id": "minecraft:white_stained_glass",
+      "ru": "Белое витраж"
+    },
+    {
+      "id": "minecraft:white_stained_glass_pane",
+      "ru": "Белый витраж"
+    },
+    {
+      "id": "minecraft:white_terracotta",
+      "ru": "Белая терракота"
+    },
+    {
+      "id": "minecraft:white_tulip",
+      "ru": "Белый тюльпан"
+    },
+    {
+      "id": "minecraft:white_wool",
+      "ru": "Белая шерсть"
+    },
+    {
+      "id": "minecraft:wild_armor_trim_smithing_template",
+      "ru": "Шаблон смазания дикой доспехи"
+    },
+    {
+      "id": "minecraft:witch_spawn_egg",
+      "ru": "Ведьма нерестится яйцо"
+    },
+    {
+      "id": "minecraft:wither_rose",
+      "ru": "Увядая поднялась"
+    },
+    {
+      "id": "minecraft:wither_skeleton_skull",
+      "ru": "Увядающий скелетный череп"
+    },
+    {
+      "id": "minecraft:wither_skeleton_spawn_egg",
+      "ru": "Яйцо скелета с скелетом"
+    },
+    {
+      "id": "minecraft:wolf_spawn_egg",
+      "ru": "Волчья яйцо"
+    },
+    {
+      "id": "minecraft:wooden_axe",
+      "ru": "Деревянный топор"
+    },
+    {
+      "id": "minecraft:wooden_hoe",
+      "ru": "Деревянная мотыга"
+    },
+    {
+      "id": "minecraft:wooden_pickaxe",
+      "ru": "Деревянный пик"
+    },
+    {
+      "id": "minecraft:wooden_shovel",
+      "ru": "Деревянная лопата"
+    },
+    {
+      "id": "minecraft:wooden_sword",
+      "ru": "Деревянный меч"
+    },
+    {
+      "id": "minecraft:writable_book",
+      "ru": "Записная книга"
+    },
+    {
+      "id": "minecraft:written_book",
+      "ru": "Письменная книга"
+    },
+    {
+      "id": "minecraft:yellow_banner",
+      "ru": "Желтый баннер"
+    },
+    {
+      "id": "minecraft:yellow_bed",
+      "ru": "Желтая кровать"
+    },
+    {
+      "id": "minecraft:yellow_candle",
+      "ru": "Желтая свеча"
+    },
+    {
+      "id": "minecraft:yellow_carpet",
+      "ru": "Желтый ковер"
+    },
+    {
+      "id": "minecraft:yellow_concrete",
+      "ru": "Желтый бетон"
+    },
+    {
+      "id": "minecraft:yellow_concrete_powder",
+      "ru": "Желтый бетонный порошок"
+    },
+    {
+      "id": "minecraft:yellow_dye",
+      "ru": "Желтый краситель"
+    },
+    {
+      "id": "minecraft:yellow_glazed_terracotta",
+      "ru": "Желтая глазурованная терракота"
+    },
+    {
+      "id": "minecraft:yellow_shulker_box",
+      "ru": "Желтая коробка шулькера"
+    },
+    {
+      "id": "minecraft:yellow_stained_glass",
+      "ru": "Желтое витраж"
+    },
+    {
+      "id": "minecraft:yellow_stained_glass_pane",
+      "ru": "Желтая витража"
+    },
+    {
+      "id": "minecraft:yellow_terracotta",
+      "ru": "Желтая терракота"
+    },
+    {
+      "id": "minecraft:yellow_wool",
+      "ru": "Желтая шерсть"
+    },
+    {
+      "id": "minecraft:zoglin_spawn_egg",
+      "ru": "Zoglin spawn egg"
+    },
+    {
+      "id": "minecraft:zombie_head",
+      "ru": "Зомби голова"
+    },
+    {
+      "id": "minecraft:zombie_horse_spawn_egg",
+      "ru": "Яйцо -нерестовая лошадь зомби"
+    },
+    {
+      "id": "minecraft:zombie_spawn_egg",
+      "ru": "Яйцо зомби"
+    },
+    {
+      "id": "minecraft:zombie_villager_spawn_egg",
+      "ru": "Zombie villager spawn egg"
+    },
+    {
+      "id": "minecraft:zombified_piglin_spawn_egg",
+      "ru": "Яйцо с зомбированным пиглином."
+    }
+  ]
+}
